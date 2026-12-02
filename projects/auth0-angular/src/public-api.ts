@@ -31,6 +31,7 @@ export {
   User,
   GenericError,
   TimeoutError,
+  NetworkError,
   MfaRequiredError,
   PopupTimeoutError,
   PopupOpenError,

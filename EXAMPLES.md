@@ -443,6 +443,20 @@ ngOnInit() {
 }
 ```
 
+If the request to Auth0's token endpoint fails (for example, the device is offline or a browser extension blocks it), the SDK emits a `NetworkError` after retrying. If the request times out, it emits a `TimeoutError` instead. Without refresh tokens, the SDK first loads an iframe, which can't detect network failures, so being offline usually gives a `TimeoutError`.
+
+These errors don't mean the user's session is invalid, so show an offline message or retry later instead of asking the user to log in again:
+
+```ts
+ngOnInit() {
+  this.authService.error$.pipe(
+    filter((e) => e instanceof NetworkError || e instanceof TimeoutError)
+  ).subscribe(() => {
+    // temporary network issue: show an offline message or retry later
+  });
+}
+```
+
 ## Organizations
 
 [Organizations](https://auth0.com/docs/organizations) is a set of features that provide better support for developers who build and maintain SaaS and Business-to-Business (B2B) applications.

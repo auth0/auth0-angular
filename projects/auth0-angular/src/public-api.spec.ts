@@ -16,6 +16,7 @@ vi.mock('@auth0/auth0-spa-js', async (importOriginal) => {
 import {
   GenericError,
   isFederatedDomain,
+  NetworkError,
   PasskeyVerificationRequiredError,
 } from './public-api';
 
@@ -61,6 +62,18 @@ describe('public-api', () => {
       expect(error).toBeInstanceOf(PasskeyVerificationRequiredError);
       expect(error).toBeInstanceOf(GenericError);
       expect(error.verificationRequired).toEqual(['email']);
+    });
+  });
+
+  describe('Network errors', () => {
+    it('re-exports NetworkError from spa-js, so instanceof checks match', async () => {
+      const spa = await import('@auth0/auth0-spa-js');
+      const error = new spa.NetworkError('Failed to fetch');
+
+      expect(NetworkError).toBe(spa.NetworkError);
+      expect(error).toBeInstanceOf(NetworkError);
+      expect(error).toBeInstanceOf(GenericError);
+      expect(error.error).toBe('network_error');
     });
   });
 });
