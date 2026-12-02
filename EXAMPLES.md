@@ -443,14 +443,25 @@ ngOnInit() {
 }
 ```
 
-If the request to Auth0's token endpoint fails (for example, the device is offline or a browser extension blocks it), the SDK emits a `NetworkError` after retrying. If the request times out, it emits a `TimeoutError` instead. Without refresh tokens, the SDK first loads an iframe, which can't detect network failures, so being offline usually gives a `TimeoutError`.
+If a token request from `getAccessTokenSilently` or `AuthHttpInterceptor` fails (for example, the device is offline or a browser extension blocks it), the SDK emits a `NetworkError` after retrying. If the request times out, it emits a `TimeoutError` instead. Without refresh tokens, the SDK first loads an iframe, which can't detect network failures, so being offline usually gives a `TimeoutError`.
 
-These errors don't mean the user's session is invalid, so show an offline message or retry later instead of asking the user to log in again:
+These errors don't mean the user's session is invalid, so show an offline message or retry later instead of asking the user to log in again. `PopupTimeoutError` is also a `TimeoutError`, but it means the user didn't finish a popup login in time, so the example leaves it out:
 
 ```ts
+import { filter } from 'rxjs/operators';
+import {
+  NetworkError,
+  PopupTimeoutError,
+  TimeoutError,
+} from '@auth0/auth0-angular';
+
 ngOnInit() {
   this.authService.error$.pipe(
-    filter((e) => e instanceof NetworkError || e instanceof TimeoutError)
+    filter(
+      (e) =>
+        (e instanceof NetworkError || e instanceof TimeoutError) &&
+        !(e instanceof PopupTimeoutError)
+    )
   ).subscribe(() => {
     // temporary network issue: show an offline message or retry later
   });
