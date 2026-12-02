@@ -443,6 +443,33 @@ ngOnInit() {
 }
 ```
 
+If a token request from `getAccessTokenSilently` or `AuthHttpInterceptor` fails (for example, the device is offline or a browser extension blocks it), the SDK emits a `NetworkError` after retrying. If the request times out, it emits a `TimeoutError` instead. Without refresh tokens, the SDK first loads an iframe, which can't detect network failures, so being offline usually gives a `TimeoutError`.
+
+These errors don't mean the user's session is invalid, so show an offline message or retry later instead of asking the user to log in again. `PopupTimeoutError` is also a `TimeoutError`, but it means the user didn't finish a popup login in time, so the example leaves it out:
+
+```ts
+import { filter } from 'rxjs/operators';
+import {
+  NetworkError,
+  PopupTimeoutError,
+  TimeoutError,
+} from '@auth0/auth0-angular';
+
+ngOnInit() {
+  this.authService.error$.pipe(
+    filter(
+      (e) =>
+        (e instanceof NetworkError || e instanceof TimeoutError) &&
+        !(e instanceof PopupTimeoutError)
+    )
+  ).subscribe(() => {
+    // temporary network issue: show an offline message or retry later
+  });
+}
+```
+
+If the login callback fails this way, `error$` also emits a `NetworkError` or `TimeoutError`, and the SDK navigates to `errorPath` (or `/` if it isn't set). The login can't be retried, so call `loginWithRedirect` once the network is back.
+
 ## Organizations
 
 [Organizations](https://auth0.com/docs/organizations) is a set of features that provide better support for developers who build and maintain SaaS and Business-to-Business (B2B) applications.
