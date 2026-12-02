@@ -1,45 +1,37 @@
 # Change Log
 
 ## [v2.17.0](https://github.com/auth0/auth0-angular/tree/v2.17.0) (2026-12-02)
-
 [Full Changelog](https://github.com/auth0/auth0-angular/compare/v2.16.0...v2.17.0)
 
 **Added**
-
 - feat: export NetworkError from auth0-spa-js [\#1142](https://github.com/auth0/auth0-angular/pull/1142) ([yogeshchoudhary147](https://github.com/yogeshchoudhary147))
 
-## [v2.16.0](https://github.com/auth0/auth0-angular/tree/v2.16.0) (2026-11-13)
+**Note:** this release requires auth0-spa-js 2.31.0, so token request timeouts now throw `TimeoutError` with the message `Timeout`. `NetworkError` and `TimeoutError` both extend `GenericError`, so catch-all `instanceof GenericError` checks now match them.
 
+## [v2.16.0](https://github.com/auth0/auth0-angular/tree/v2.16.0) (2026-11-13)
 [Full Changelog](https://github.com/auth0/auth0-angular/compare/v2.15.0...v2.16.0)
 
 **Added**
-
 - feat(auth): add revokeRefreshToken method and update examples [\#1126](https://github.com/auth0/auth0-angular/pull/1126) ([siddhikotak](https://github.com/siddhikotak))
 
 ## [v2.15.0](https://github.com/auth0/auth0-angular/tree/v2.15.0) (2026-10-30)
-
 [Full Changelog](https://github.com/auth0/auth0-angular/compare/v2.14.0...v2.15.0)
 
 **Added**
-
 - feat(myaccount): add getUserProfile and updateUserProfile methods [\#1119](https://github.com/auth0/auth0-angular/pull/1119) ([siddhikotak](https://github.com/siddhikotak))
 
 ## [v2.14.0](https://github.com/auth0/auth0-angular/tree/v2.14.0) (2026-10-27)
-
 [Full Changelog](https://github.com/auth0/auth0-angular/compare/v2.13.0...v2.14.0)
 
 **Added**
-
 - feat: add granular passkey APIs for signup and login [\#1114](https://github.com/auth0/auth0-angular/pull/1114) ([siddhikotak](https://github.com/siddhikotak))
 - feat: add identifier verification support for passkey signup [\#1106](https://github.com/auth0/auth0-angular/pull/1106) ([siddhikotak](https://github.com/siddhikotak))
 - feat: enforce IPSIE session_expiry ceiling on local session lifetime [\#1098](https://github.com/auth0/auth0-angular/pull/1098) ([siddhikotak](https://github.com/siddhikotak))
 
 ## [v2.13.0](https://github.com/auth0/auth0-angular/tree/v2.13.0) (2026-09-28)
-
 [Full Changelog](https://github.com/auth0/auth0-angular/compare/v2.12.0...v2.13.0)
 
 **Added**
-
 - feat: add Experiment Center variant override support [\#1055](https://github.com/auth0/auth0-angular/pull/1055) ([siddhikotak](https://github.com/siddhikotak))
 
 ## [v2.12.0](https://github.com/auth0/auth0-angular/tree/v2.12.0) (2026-09-17)
