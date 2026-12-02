@@ -43,7 +43,7 @@
     "@angular-eslint/schematics": "^20.7.0",
     "@angular-eslint/template-parser": "^20.7.0",
     "@angular/build": "^20.3.41",
-    "@angular/cli": "^20.3.43",
+    "@angular/cli": "^22.3.0",
     "@angular/compiler-cli": "^20.3.35",
     "@angular/forms": "^20.3.35",
     "@cypress/schematic": "^2.5.2",
