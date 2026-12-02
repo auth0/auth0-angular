@@ -1,5 +1,13 @@
 # Change Log
 
+## [v2.17.0](https://github.com/auth0/auth0-angular/tree/v2.17.0) (2026-12-02)
+[Full Changelog](https://github.com/auth0/auth0-angular/compare/v2.16.0...v2.17.0)
+
+**Added**
+- feat: export NetworkError from auth0-spa-js [\#1142](https://github.com/auth0/auth0-angular/pull/1142) ([yogeshchoudhary147](https://github.com/yogeshchoudhary147))
+
+**Note:** this release requires auth0-spa-js 2.31.0, so token request timeouts now throw `TimeoutError` with the message `Timeout`. `NetworkError` and `TimeoutError` both extend `GenericError`, so catch-all `instanceof GenericError` checks now match them.
+
 ## [v2.16.0](https://github.com/auth0/auth0-angular/tree/v2.16.0) (2026-11-13)
 [Full Changelog](https://github.com/auth0/auth0-angular/compare/v2.15.0...v2.16.0)
 
