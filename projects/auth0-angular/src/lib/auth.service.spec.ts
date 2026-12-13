@@ -1547,6 +1547,38 @@ describe('AuthService', () => {
       expect(receivedState.response_type).toBe(ResponseType.ConnectCode);
       expect(receivedState.connectedAccount).toEqual(connectedAccount);
     });
+
+    it('should complete a ConnectCode callback even if isAuthenticated is false', async () => {
+      // A ConnectCode callback does not renew the local session, so
+      // isAuthenticated can be false (e.g. the session_expiry ceiling was
+      // reached during the connect flow). The callback must not wait for
+      // isAuthenticated$ to become true.
+      (
+        auth0Client.isAuthenticated as unknown as MockInstance
+      ).mockResolvedValue(false);
+      (
+        auth0Client.handleRedirectCallback as unknown as MockInstance
+      ).mockResolvedValue({
+        appState: { target: '/connected' },
+        response_type: ResponseType.ConnectCode,
+        id: 'abc123',
+        connection: 'google-oauth2',
+        access_type: 'offline' as ConnectAccountRedirectResult['access_type'],
+        created_at: '2024-01-01T00:00:00.000Z',
+        expires_at: '2024-01-02T00:00:00.000Z',
+      });
+      const localService = createService();
+
+      // App already loaded (isLoading = false), as in the Capacitor flow
+      await firstValueFrom(localService.isLoading$.pipe(filter((l) => !l)));
+
+      const result = await firstValueFrom(
+        localService.handleRedirectCallback()
+      );
+
+      expect(result.response_type).toBe(ResponseType.ConnectCode);
+      expect(navigator.navigateByUrl).toHaveBeenCalledWith('/connected');
+    });
   });
 
   describe('getDpopNonce', () => {
