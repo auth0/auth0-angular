@@ -475,18 +475,22 @@ export class AuthService<TAppState extends AppState = AppState>
         if (!isLoading) {
           this.authState.refresh();
           // Capacitor flow: app was already running so isLoading is false.
-          // refresh() is async — wait for isAuthenticated$ to become true
-          // before navigating so AuthGuard does not read the stale cached false.
-          // Skipped for ConnectCode: the user was already logged in, and the
-          // callback does not renew the session, so isAuthenticated can be false.
-          if (response_type !== ResponseType.ConnectCode) {
-            return this.authState.isAuthenticated$.pipe(
-              filter((authenticated) => authenticated),
-              take(1),
-              tap(() => this.navigator.navigateByUrl(target)),
-              map(() => result)
-            );
-          }
+          // refresh() is async. If the user is logged in, wait for
+          // isAuthenticated$ to become true before navigating, so AuthGuard
+          // does not read the stale cached false. If not (e.g. the session
+          // expired), there is nothing to wait for.
+          return from(this.auth0Client.isAuthenticated()).pipe(
+            switchMap((authenticated) =>
+              authenticated
+                ? this.authState.isAuthenticated$.pipe(
+                    filter((value) => value),
+                    take(1)
+                  )
+                : of(false)
+            ),
+            tap(() => this.navigator.navigateByUrl(target)),
+            map(() => result)
+          );
         }
 
         this.navigator.navigateByUrl(target);

@@ -1579,6 +1579,29 @@ describe('AuthService', () => {
       expect(result.response_type).toBe(ResponseType.ConnectCode);
       expect(navigator.navigateByUrl).toHaveBeenCalledWith('/connected');
     });
+
+    it('should complete a login callback even if isAuthenticated is false', async () => {
+      // A login callback can succeed while isAuthenticated() is false right
+      // away, e.g. when session_expiry is within auth0-spa-js's 30s leeway.
+      // The callback must not wait for isAuthenticated$ to become true.
+      (
+        auth0Client.isAuthenticated as unknown as MockInstance
+      ).mockResolvedValue(false);
+      (
+        auth0Client.handleRedirectCallback as unknown as MockInstance
+      ).mockResolvedValue({
+        appState: { target: '/home' },
+        response_type: ResponseType.Code,
+      });
+      const localService = createService();
+
+      // App already loaded (isLoading = false), as in the Capacitor flow
+      await firstValueFrom(localService.isLoading$.pipe(filter((l) => !l)));
+
+      await firstValueFrom(localService.handleRedirectCallback());
+
+      expect(navigator.navigateByUrl).toHaveBeenCalledWith('/home');
+    });
   });
 
   describe('getDpopNonce', () => {
