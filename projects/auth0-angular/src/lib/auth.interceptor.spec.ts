@@ -90,8 +90,9 @@ describe('The Auth HTTP Interceptor', () => {
     isLoading$ = new BehaviorSubject<boolean>(false);
     req = undefined as any;
 
+    // spa-js validates the domain when the client is created, so it can't be empty.
     auth0Client = new Auth0Client({
-      domain: '',
+      domain: 'test.domain.com',
       clientId: '',
     });
 

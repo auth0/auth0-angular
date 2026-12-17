@@ -133,6 +133,7 @@ export type {
   PushNotificationEnrollmentChallengeResponse,
   RecoveryCodeEnrollmentChallengeResponse,
   PasswordEnrollmentChallengeResponse,
+  PasswordPolicy,
   EnrollmentVerifyOptions,
   PasskeyEnrollmentVerifyOptions,
   PhoneEnrollmentVerifyOptions,
