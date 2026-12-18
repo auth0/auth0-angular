@@ -2508,6 +2508,7 @@ import {
 @Component({ selector: 'app-change-password', template: '' })
 export class ChangePasswordComponent {
   private auth = inject(AuthService);
+  // Disable your form's submit button while this is undefined
   challenge?: PasswordEnrollmentChallengeResponse;
 
   // 1. Start: returns the connection's password policy
@@ -2518,27 +2519,36 @@ export class ChangePasswordComponent {
         // Optional: connection (the database connection name) and
         // identity_user_id (the identity to update, if the user has linked accounts)
       })
-      .subscribe((challenge) => {
-        // TypeScript needs this check before you can use challenge.policy
-        if (challenge.type === 'password') {
-          // Use challenge.policy to show the rules while the user types, e.g.
-          // challenge.policy.complexity.min_length or challenge.policy.history.size
-          this.challenge = challenge;
-        }
+      .subscribe({
+        next: (challenge) => {
+          // TypeScript needs this check before you can use challenge.policy
+          if (challenge.type === 'password') {
+            // Use challenge.policy to show the rules while the user types, e.g.
+            // challenge.policy.complexity.min_length or challenge.policy.history.size
+            this.challenge = challenge;
+          }
+        },
+        error: (err) => {
+          // Show the error, e.g. when the connection has self-service password
+          // changes disabled, and let the user retry with start()
+        },
       });
   }
 
   // 2. Verify: set the new password
   submit(newPassword: string) {
-    if (!this.challenge) {
+    const challenge = this.challenge;
+    if (!challenge) {
       return;
     }
+    // The auth_session works only once: clear it, so the form can't send it again
+    this.challenge = undefined;
 
     this.auth.myAccount
       .enrollmentVerify({
         type: 'password',
-        location: this.challenge.location,
-        auth_session: this.challenge.auth_session,
+        location: challenge.location,
+        auth_session: challenge.auth_session,
         new_password: newPassword, // from your password form
       })
       .subscribe({
@@ -2567,8 +2577,18 @@ The policy's type is `PasswordPolicy`. Use it to pass the policy to other code, 
 ```ts
 import { PasswordPolicy } from '@auth0/auth0-angular';
 
+// Lists the main rules. enrollmentVerify() checks the full policy, including
+// rules this leaves out, such as blocking common passwords.
 function passwordRules(policy: PasswordPolicy): string[] {
   const rules = [`At least ${policy.complexity.min_length} characters`];
+  const types = policy.complexity.character_types.join(', ');
+  if (types) {
+    rules.push(
+      policy.complexity.character_type_rule === 'three_of_four'
+        ? `At least three of: ${types}`
+        : `Must include: ${types}`
+    );
+  }
   if (policy.history.active) {
     rules.push(`Different from your last ${policy.history.size} passwords`);
   }
