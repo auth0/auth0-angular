@@ -241,6 +241,8 @@ export interface ObservableMyAccountApiClient {
   /**
    * Starts enrollment of an authentication method.
    * Returns a challenge response containing `auth_session` and type-specific data.
+   * Its `type` always matches `options.type`, so you can use it to narrow the
+   * response, for example to read the password `policy`.
    * @throws {MyAccountApiError}
    */
   enrollmentChallenge(

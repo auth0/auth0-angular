@@ -18,6 +18,12 @@ import {
   PasskeyGetTokenError,
   PasskeyVerificationRequiredError,
   MyAccountApiError,
+  MyAccountApiClient,
+} from '@auth0/auth0-spa-js';
+import type {
+  Fetcher,
+  PasswordAuthenticationMethod,
+  PasswordPolicy,
 } from '@auth0/auth0-spa-js';
 import { AbstractNavigator } from './abstract-navigator';
 import { Observable } from 'rxjs';
@@ -101,8 +107,9 @@ describe('AuthService', () => {
 
   beforeEach(() => {
     authConfig = {};
+    // spa-js validates the domain when the client is created, so it can't be empty.
     auth0Client = new Auth0Client({
-      domain: '',
+      domain: 'test.domain.com',
       clientId: '',
     });
 
@@ -2937,6 +2944,248 @@ describe('AuthService', () => {
             })
           )
         ).rejects.toBe(errorObj);
+      });
+    });
+
+    describe('password', () => {
+      const location =
+        'https://test.domain.com/me/v1/authentication-methods/password%7Cnew';
+      const policy: PasswordPolicy = {
+        complexity: {
+          min_length: 8,
+          character_types: ['lowercase', 'uppercase', 'number', 'special'],
+          character_type_rule: 'all',
+          identical_characters: 'block',
+          sequential_characters: 'block',
+          max_length_exceeded: 'error',
+        },
+        profile_data: { active: true, blocked_fields: ['name', 'email'] },
+        history: { active: true, size: 5 },
+        dictionary: { active: true, default: 'en_10k' },
+      };
+      const passwordMethod: PasswordAuthenticationMethod = {
+        id: 'password|pwd_a1b2c3d4e5f6',
+        type: 'password',
+        identity_user_id: 'auth0|64e6abc',
+        last_password_reset: '2026-05-11T14:30:00.000Z',
+        created_at: '2025-01-15T10:00:00.000Z',
+        usage: ['primary'],
+      };
+      const badRequest = (detail: string) =>
+        new MyAccountApiError({
+          type: 'https://auth0.com/api-errors/A0E-400-0001',
+          status: 400,
+          title: 'Bad Request',
+          detail,
+        });
+
+      it('should forward connection and identity_user_id and return the password policy', async () => {
+        const challenge = {
+          type: 'password' as const,
+          id: 'password|new',
+          location,
+          auth_session: 'session-abc',
+          policy,
+        };
+        (
+          auth0Client.myAccount.enrollmentChallenge as unknown as MockInstance
+        ).mockResolvedValue(challenge);
+        const options = {
+          type: 'password' as const,
+          connection: 'Username-Password-Authentication',
+          identity_user_id: 'auth0|64e6abc',
+        };
+        const service = createService();
+
+        const result = await firstValueFrom(
+          service.myAccount.enrollmentChallenge(options)
+        );
+
+        expect(auth0Client.myAccount.enrollmentChallenge).toHaveBeenCalledWith(
+          options
+        );
+        expect(result).toEqual(challenge);
+      });
+
+      it('should bubble MyAccountApiError when self-service password changes are disabled', async () => {
+        const errorObj = badRequest(
+          'Self service password updating is disabled'
+        );
+        (
+          auth0Client.myAccount.enrollmentChallenge as unknown as MockInstance
+        ).mockRejectedValue(errorObj);
+        const service = createService();
+
+        await expect(
+          firstValueFrom(
+            service.myAccount.enrollmentChallenge({ type: 'password' })
+          )
+        ).rejects.toBe(errorObj);
+      });
+
+      it('should forward the new password and return the password method', async () => {
+        (
+          auth0Client.myAccount.enrollmentVerify as unknown as MockInstance
+        ).mockResolvedValue(passwordMethod);
+        const options = {
+          type: 'password' as const,
+          location,
+          auth_session: 'session-abc',
+          new_password: 'SecretPassword123!',
+        };
+        const service = createService();
+
+        const result = await firstValueFrom(
+          service.myAccount.enrollmentVerify(options)
+        );
+
+        expect(auth0Client.myAccount.enrollmentVerify).toHaveBeenCalledWith(
+          options
+        );
+        expect(result).toEqual(passwordMethod);
+      });
+
+      it.each([
+        'Password is too weak',
+        'Password is too common',
+        'Password has previously been used',
+        'Password contains user information',
+        'Invalid or expired session',
+      ])(
+        'should bubble MyAccountApiError "%s" when the new password is rejected',
+        async (detail) => {
+          const errorObj = badRequest(detail);
+          (
+            auth0Client.myAccount.enrollmentVerify as unknown as MockInstance
+          ).mockRejectedValue(errorObj);
+          const service = createService();
+
+          await expect(
+            firstValueFrom(
+              service.myAccount.enrollmentVerify({
+                type: 'password',
+                location,
+                auth_session: 'session-abc',
+                new_password: 'weak',
+              })
+            )
+          ).rejects.toBe(errorObj);
+        }
+      );
+
+      it('should delete the password method by its id', async () => {
+        const service = createService();
+
+        const result = await firstValueFrom(
+          service.myAccount.deleteAuthenticationMethod(passwordMethod.id)
+        );
+
+        expect(
+          auth0Client.myAccount.deleteAuthenticationMethod
+        ).toHaveBeenCalledWith(passwordMethod.id);
+        expect(result).toBeUndefined();
+      });
+
+      it('should bubble MyAccountApiError when the password is the last primary method', async () => {
+        const errorObj = badRequest(
+          'Cannot delete last primary authentication method'
+        );
+        (
+          auth0Client.myAccount
+            .deleteAuthenticationMethod as unknown as MockInstance
+        ).mockRejectedValue(errorObj);
+        const service = createService();
+
+        await expect(
+          firstValueFrom(
+            service.myAccount.deleteAuthenticationMethod(passwordMethod.id)
+          )
+        ).rejects.toBe(errorObj);
+      });
+
+      describe('with the spa-js MyAccountApiClient', () => {
+        // The tests above stub auth0Client.myAccount. These use the real client
+        // and stub only its fetcher, to check what the SDK makes of API responses.
+        let fetchWithAuth: Mock;
+
+        beforeEach(() => {
+          fetchWithAuth = vi.fn();
+          Object.defineProperty(auth0Client, 'myAccount', {
+            value: new MyAccountApiClient(
+              { fetchWithAuth } as unknown as Fetcher<Response>,
+              'https://test.domain.com/me/'
+            ),
+          });
+        });
+
+        it('should set type on the password challenge, so it can be narrowed to read the policy', async () => {
+          // The API response has no `type` field
+          fetchWithAuth.mockResolvedValueOnce(
+            new Response(
+              JSON.stringify({
+                id: 'password|new',
+                auth_session: 'session-abc',
+                policy,
+              }),
+              { status: 201, headers: { Location: location } }
+            )
+          );
+          const service = createService();
+
+          const challenge = await firstValueFrom(
+            service.myAccount.enrollmentChallenge({ type: 'password' })
+          );
+
+          expect(challenge).toEqual({
+            type: 'password',
+            id: 'password|new',
+            location,
+            auth_session: 'session-abc',
+            policy,
+          });
+        });
+
+        it('should resolve a relative Location, so verify calls the My Account API', async () => {
+          fetchWithAuth
+            .mockResolvedValueOnce(
+              new Response(
+                JSON.stringify({
+                  id: 'password|new',
+                  auth_session: 'session-abc',
+                }),
+                {
+                  status: 201,
+                  headers: {
+                    Location: '/me/v1/authentication-methods/password%7Cnew',
+                  },
+                }
+              )
+            )
+            .mockResolvedValueOnce(
+              new Response(JSON.stringify(passwordMethod))
+            );
+          const service = createService();
+
+          const challenge = await firstValueFrom(
+            service.myAccount.enrollmentChallenge({ type: 'password' })
+          );
+          const method = await firstValueFrom(
+            service.myAccount.enrollmentVerify({
+              type: 'password',
+              location: challenge.location,
+              auth_session: challenge.auth_session,
+              new_password: 'SecretPassword123!',
+            })
+          );
+
+          expect(challenge.location).toBe(location);
+          expect(fetchWithAuth).toHaveBeenLastCalledWith(
+            `${location}/verify`,
+            expect.anything(),
+            expect.anything()
+          );
+          expect(method).toEqual(passwordMethod);
+        });
       });
     });
 

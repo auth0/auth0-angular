@@ -46,9 +46,9 @@ The `test-setup.ts` still handles `reflect-metadata` and `cross-fetch/polyfill` 
 ## Conventions
 
 - Tests use Angular `TestBed` to configure the DI context
-- `Auth0Client` is instantiated as a real object then spied on:
+- `Auth0Client` is instantiated as a real object then spied on. Use a valid domain: since auth0-spa-js 2.32.0, an empty, missing or malformed `domain` throws a `DomainValidationError` when the client is created:
   ```typescript
-  auth0Client = new Auth0Client({ domain: '', clientId: '' });
+  auth0Client = new Auth0Client({ domain: 'test.domain.com', clientId: '' });
   vi.spyOn(auth0Client, 'checkSession').mockResolvedValue();
   ```
 - The `loaded()` helper filters `isLoading$` to wait for the SDK to finish initializing before asserting:

@@ -2490,24 +2490,132 @@ this.auth.myAccount
 
 #### Enroll Password
 
+> [!NOTE]
+> Password management through the My Account API is currently in [Early Access](https://auth0.com/docs/troubleshoot/product-lifecycle/product-release-stages#early-access). The feature must be enabled for your tenant.
+
+Users can set a password, change it, or remove it. The same two steps set a first password and change an existing one, and both need the `create:me:authentication_methods` scope. This works only for database connections, and not when the connection has self-service password changes disabled.
+
+The user types the new password between the two steps, so start when your password form opens and verify when it's submitted:
+
 ```ts
-import { switchMap } from 'rxjs';
+import { Component, inject } from '@angular/core';
+import {
+  AuthService,
+  MyAccountApiError,
+  PasswordEnrollmentChallengeResponse,
+} from '@auth0/auth0-angular';
 
-this.auth.myAccount
-  .enrollmentChallenge({ type: 'password' })
-  .pipe(
-    switchMap(async (challenge) => {
-      const newPassword = await promptUserForPassword();
+@Component({ selector: 'app-change-password', template: '' })
+export class ChangePasswordComponent {
+  private auth = inject(AuthService);
+  // Disable your form's submit button while this is undefined
+  challenge?: PasswordEnrollmentChallengeResponse;
 
-      return this.auth.myAccount.enrollmentVerify({
+  // 1. Start: returns the connection's password policy
+  start() {
+    this.auth.myAccount
+      .enrollmentChallenge({
+        type: 'password',
+        // Optional: connection (the database connection name) and
+        // identity_user_id (the identity to update, if the user has linked accounts)
+      })
+      .subscribe({
+        next: (challenge) => {
+          // TypeScript needs this check before you can use challenge.policy
+          if (challenge.type === 'password') {
+            // Use challenge.policy to show the rules while the user types, e.g.
+            // challenge.policy.complexity.min_length or challenge.policy.history.size
+            this.challenge = challenge;
+          }
+        },
+        error: (err) => {
+          // Show the error, e.g. when the connection has self-service password
+          // changes disabled, and let the user retry with start()
+        },
+      });
+  }
+
+  // 2. Verify: set the new password
+  submit(newPassword: string) {
+    const challenge = this.challenge;
+    if (!challenge) {
+      return;
+    }
+    // The auth_session works only once: clear it, so the form can't send it again
+    this.challenge = undefined;
+
+    this.auth.myAccount
+      .enrollmentVerify({
         type: 'password',
         location: challenge.location,
         auth_session: challenge.auth_session,
-        new_password: newPassword,
+        new_password: newPassword, // from your password form
+      })
+      .subscribe({
+        next: () => {
+          // Password set. To look up or delete it later, get its ID from
+          // getAuthenticationMethods('password')
+        },
+        error: (err) => {
+          if (err instanceof MyAccountApiError) {
+            // err.detail says why, e.g. 'Password is too weak' or
+            // 'Invalid or expired session'. For a policy failure,
+            // err.validation_errors lists the rules the password broke.
+          }
+          // Get a new auth_session before the user retries
+          this.start();
+        },
       });
-    })
+  }
+}
+```
+
+The `auth_session` is short-lived and works only once. After any failed verify, including a password the policy rejects, call `enrollmentChallenge()` again before the user retries.
+
+The policy's type is `PasswordPolicy`. Use it to pass the policy to other code, for example to list the rules next to the password field:
+
+```ts
+import { PasswordPolicy } from '@auth0/auth0-angular';
+
+// Lists the main rules. enrollmentVerify() checks the full policy, including
+// rules this leaves out, such as blocking common passwords.
+function passwordRules(policy: PasswordPolicy): string[] {
+  const rules = [`At least ${policy.complexity.min_length} characters`];
+  const types = policy.complexity.character_types.join(', ');
+  if (types) {
+    rules.push(
+      policy.complexity.character_type_rule === 'three_of_four'
+        ? `At least three of: ${types}`
+        : `Must include: ${types}`
+    );
+  }
+  if (policy.history.active) {
+    rules.push(`Different from your last ${policy.history.size} passwords`);
+  }
+  if (policy.profile_data.active) {
+    rules.push('No personal information, such as your name or email');
+  }
+  return rules;
+}
+
+// In ChangePasswordComponent: passwordRules(this.challenge.policy)
+```
+
+Passwords can't be changed with `updateAuthenticationMethod()`; use the two steps above. To remove a password, delete it. This needs the `delete:me:authentication_methods` scope (and `read:me:authentication_methods` to look up the ID). The API rejects the request unless the user has another primary authentication method, such as a passkey, and the database connection doesn't require a password.
+
+```ts
+import { EMPTY, switchMap } from 'rxjs';
+
+this.auth.myAccount
+  .getAuthenticationMethods('password')
+  .pipe(
+    switchMap(([password]) =>
+      password
+        ? this.auth.myAccount.deleteAuthenticationMethod(password.id)
+        : EMPTY
+    )
   )
-  .subscribe({ next: (method) => console.log('Password enrolled:', method) });
+  .subscribe({ error: (err) => console.error(err) });
 ```
 
 <a id="profile"></a>
