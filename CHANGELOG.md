@@ -1,5 +1,11 @@
 # Change Log
 
+## [v2.18.0](https://github.com/auth0/auth0-angular/tree/v2.18.0) (2026-12-18)
+[Full Changelog](https://github.com/auth0/auth0-angular/compare/v2.17.0...v2.18.0)
+
+**Added**
+- feat(myaccount): support password management and export PasswordPolicy [\#1162](https://github.com/auth0/auth0-angular/pull/1162) ([siddhikotak](https://github.com/siddhikotak))
+
 ## [v2.17.0](https://github.com/auth0/auth0-angular/tree/v2.17.0) (2026-12-02)
 [Full Changelog](https://github.com/auth0/auth0-angular/compare/v2.16.0...v2.17.0)
 
