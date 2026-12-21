@@ -2,7 +2,11 @@
     "packagePath": "projects/auth0-angular",
     "conventionalCommits": true,
     "files": {
-        ".version": []
+        ".version": [],
+        "projects/auth0-angular/skills/enterprise-connect/SKILL.md": ["library_version: {MAJOR}.{MINOR}.{PATCH}"],
+        "projects/auth0-angular/skills/mfa/SKILL.md": ["library_version: {MAJOR}.{MINOR}.{PATCH}"],
+        "projects/auth0-angular/skills/organizations/SKILL.md": ["library_version: {MAJOR}.{MINOR}.{PATCH}"],
+        "projects/auth0-angular/skills/passkeys/SKILL.md": ["library_version: {MAJOR}.{MINOR}.{PATCH}"]
     },
     "postbump": "npm run docs"
 }
