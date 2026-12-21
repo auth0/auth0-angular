@@ -23,4 +23,4 @@
 | API of a feature that has a skill removed, renamed, or deprecated | `projects/auth0-angular/skills/<feature>/SKILL.md`: remove or replace every mention; a skill must never describe an API that no longer exists |
 | `@auth0/auth0-spa-js` dependency bump that changes how a feature that has a skill behaves | `projects/auth0-angular/skills/<feature>/SKILL.md`: any spa-js version condition in the text |
 
-Skills: edit only the affected `skills/<feature>/SKILL.md`. Skip it when the change doesn't alter how the feature is used (refactors, internal fixes, tests). Don't edit `metadata.library_version` by hand; it is set at release.
+Skills: edit only the affected `skills/<feature>/SKILL.md`. Skip it when the change doesn't alter how the feature is used (refactors, internal fixes, tests). Don't edit `metadata.library_version` by hand; it is set at release. A new skill must be listed in `.shiprc` `files` with the `library_version: {MAJOR}.{MINOR}.{PATCH}` pattern, or the release won't bump it; `projects/auth0-angular/src/skills.spec.ts` fails when it is missing.
