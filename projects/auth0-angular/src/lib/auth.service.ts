@@ -263,7 +263,7 @@ export class AuthService<TAppState extends AppState = AppState>
    * @param options The login options
    * @param config Configuration for the popup window
    *
-   * @returns An Observable that completes once the user has logged in and the authentication state is refreshed
+   * @returns An Observable that completes once the user has logged in, which triggers a refresh of the authentication state (observe `user$` for the updated user)
    *
    * @category Authentication
    */
