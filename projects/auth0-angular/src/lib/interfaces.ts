@@ -31,9 +31,23 @@ import type {
 } from '@auth0/auth0-spa-js';
 import { Observable } from 'rxjs';
 
+/**
+ * The options for `AuthService.loginWithRedirect`. Same as the spa-js
+ * `RedirectLoginOptions` without `onRedirect`, which the service handles itself.
+ *
+ * @typeParam TAppState The shape of the `appState` to store before the redirect
+ *
+ * @category Service & State
+ */
 export interface RedirectLoginOptions<TAppState>
   extends Omit<SPARedirectLoginOptions<TAppState>, 'onRedirect'> {}
 
+/**
+ * The options for `AuthService.logout`. Same as the spa-js `LogoutOptions`
+ * without `onRedirect`, which the service handles itself.
+ *
+ * @category Service & State
+ */
 export interface LogoutOptions extends Omit<SPALogoutOptions, 'onRedirect'> {}
 
 /**
@@ -41,17 +55,23 @@ export interface LogoutOptions extends Omit<SPALogoutOptions, 'onRedirect'> {}
  *
  * This is the Angular counterpart of `MfaApiClient` from `@auth0/auth0-spa-js`.
  * All methods return `Observable` instead of `Promise`.
+ *
+ * @category Service & State
  */
 export interface ObservableMfaApiClient {
   /**
    * Returns the list of enrolled MFA authenticators for the current user,
    * filtered by the challenge types stored in the MFA context.
+   * @param mfaToken The `mfa_token` from the `MfaRequiredError`
+   * @returns An Observable that emits the enrolled authenticators
    * @throws {MfaListAuthenticatorsError}
    */
   getAuthenticators(mfaToken: string): Observable<Authenticator[]>;
 
   /**
    * Enrolls a new MFA authenticator (OTP, SMS, Voice, Email, or Push).
+   * @param params The factor to enroll and its details
+   * @returns An Observable that emits the enrollment response
    * @throws {MfaEnrollmentError}
    */
   enroll(params: EnrollParams): Observable<EnrollmentResponse>;
@@ -60,6 +80,8 @@ export interface ObservableMfaApiClient {
    * Initiates an MFA challenge, sending an OOB code via SMS, email, or push,
    * or preparing for OTP entry. Required for all factor types except OTP,
    * where it is optional.
+   * @param params The MFA token, the challenge type and optionally the authenticator to challenge
+   * @returns An Observable that emits the challenge response
    * @throws {MfaChallengeError}
    */
   challenge(
@@ -69,6 +91,8 @@ export interface ObservableMfaApiClient {
   /**
    * Returns the available enrollment factors from the stored MFA context.
    * A non-empty result means the user must enroll before they can authenticate.
+   * @param mfaToken The `mfa_token` from the `MfaRequiredError`
+   * @returns An Observable that emits the factors the user can enroll
    * @throws {MfaEnrollmentFactorsError}
    */
   getEnrollmentFactors(mfaToken: string): Observable<EnrollmentFactor[]>;
@@ -78,6 +102,8 @@ export interface ObservableMfaApiClient {
    * automatically from the provided field: `otp`, `oobCode`, or `recoveryCode`.
    * Angular auth state (`isAuthenticated$`, `user$`) is not updated automatically —
    * call `getAccessTokenSilently()` afterwards to reflect the new session.
+   * @param params The MFA token and the OTP, OOB or recovery code to verify
+   * @returns An Observable that emits the token endpoint response
    * @throws {MfaVerifyError}
    */
   verify(params: VerifyParams): Observable<TokenEndpointResponse>;
@@ -92,6 +118,8 @@ export interface ObservableMfaApiClient {
  * `getLoginChallenge` and `getTokenWithPasskey` are granular APIs for running
  * the WebAuthn ceremony yourself.
  * All methods return `Observable` instead of `Promise`.
+ *
+ * @category Service & State
  */
 export interface ObservablePasskeyApiClient {
   /**
@@ -101,6 +129,8 @@ export interface ObservablePasskeyApiClient {
    * If the connection requires identifier verification, this errors with
    * `PasskeyVerificationRequiredError` before the passkey prompt is shown.
    * Collect the OTP codes and call `continueSignup()` to finish.
+   * @param options The signup options
+   * @returns An Observable that emits the token endpoint response
    * @throws {PasskeyRegisterError}
    * @throws {PasskeyVerificationRequiredError}
    * @throws {PasskeyGetTokenError}
@@ -118,6 +148,8 @@ export interface ObservablePasskeyApiClient {
    * `PasskeyGetTokenError` where `isRetryable` is `true`. Collect new codes for
    * `error.verificationRequired` and call `continueSignup()` again; the same
    * passkey is reused, so the user is not prompted again.
+   * @param verification The OTP codes for the identifiers that need verification
+   * @returns An Observable that emits the token endpoint response
    * @throws {PasskeyError} With code `no_pending_signup`, `missing_verification_code` or `passkey_cancelled`
    * @throws {PasskeyGetTokenError} If an OTP code is wrong and the session is still active (`isRetryable: true`)
    * @throws {GenericError} If the token exchange fails
@@ -130,6 +162,8 @@ export interface ObservablePasskeyApiClient {
   /**
    * Authenticates an existing user via passkey assertion.
    * Updates `isAuthenticated$` and `user$` on success.
+   * @param options The login options
+   * @returns An Observable that emits the token endpoint response
    * @throws {PasskeyChallengeError}
    * @throws {PasskeyGetTokenError}
    * @throws {PasskeyError}
@@ -150,6 +184,8 @@ export interface ObservablePasskeyApiClient {
    * `getTokenWithPasskey()`.
    *
    * Does not change the auth state.
+   * @param options The signup challenge options
+   * @returns An Observable that emits the signup challenge
    * @throws {PasskeyError} If WebAuthn is not supported in the browser
    * @throws {PasskeyRegisterError} If the challenge request fails
    */
@@ -166,6 +202,8 @@ export interface ObservablePasskeyApiClient {
    * to `getTokenWithPasskey()`.
    *
    * Does not change the auth state.
+   * @param options The login challenge options
+   * @returns An Observable that emits the login challenge
    * @throws {PasskeyError} If WebAuthn is not supported in the browser
    * @throws {PasskeyChallengeError} If the challenge request fails
    */
@@ -185,6 +223,8 @@ export interface ObservablePasskeyApiClient {
    * this errors with a `PasskeyGetTokenError` where `isRetryable` is `true`.
    * Call `getTokenWithPasskey()` again with `error.authSession`, the same
    * `credential`, and new codes for `error.verificationRequired`.
+   * @param options The `authSession`, the signed credential and any verification codes
+   * @returns An Observable that emits the token endpoint response
    * @throws {PasskeyError} If WebAuthn is not supported in the browser
    * @throws {PasskeyError} If the credential is invalid or a code in `verification` is empty
    * @throws {PasskeyGetTokenError} If an OTP code is wrong and the session is still active (`isRetryable: true`)
@@ -200,10 +240,13 @@ export interface ObservablePasskeyApiClient {
  *
  * This is the Angular counterpart of `MyAccountApiClient` from `@auth0/auth0-spa-js`.
  * All methods return `Observable` instead of `Promise`.
+ *
+ * @category Service & State
  */
 export interface ObservableMyAccountApiClient {
   /**
    * Returns the list of factors with their enabled and enrollment status.
+   * @returns An Observable that emits the factors
    * @throws {MyAccountApiError}
    */
   getFactors(): Observable<Factor[]>;
@@ -211,6 +254,8 @@ export interface ObservableMyAccountApiClient {
   /**
    * Returns the authenticated user's enrolled authentication methods,
    * optionally filtered by type.
+   * @param type Only return methods of this type
+   * @returns An Observable that emits the authentication methods
    * @throws {MyAccountApiError}
    */
   getAuthenticationMethods(
@@ -219,18 +264,25 @@ export interface ObservableMyAccountApiClient {
 
   /**
    * Returns a single authentication method by its ID.
+   * @param id The ID of the authentication method
+   * @returns An Observable that emits the authentication method
    * @throws {MyAccountApiError}
    */
   getAuthenticationMethod(id: string): Observable<AuthenticationMethod>;
 
   /**
    * Deletes the specified authentication method.
+   * @param id The ID of the authentication method to delete
+   * @returns An Observable that completes once the method is deleted
    * @throws {MyAccountApiError}
    */
   deleteAuthenticationMethod(id: string): Observable<void>;
 
   /**
    * Updates the specified authentication method (e.g. name, preferred phone method).
+   * @param id The ID of the authentication method to update
+   * @param data The fields to update
+   * @returns An Observable that emits the updated authentication method
    * @throws {MyAccountApiError}
    */
   updateAuthenticationMethod(
@@ -243,6 +295,8 @@ export interface ObservableMyAccountApiClient {
    * Returns a challenge response containing `auth_session` and type-specific data.
    * Its `type` always matches `options.type`, so you can use it to narrow the
    * response, for example to read the password `policy`.
+   * @param options The type of method to enroll and its details
+   * @returns An Observable that emits the enrollment challenge response
    * @throws {MyAccountApiError}
    */
   enrollmentChallenge(
@@ -252,6 +306,8 @@ export interface ObservableMyAccountApiClient {
   /**
    * Completes enrollment by verifying the challenge response.
    * Returns the created `AuthenticationMethod`.
+   * @param options The method type and the data that completes the enrollment
+   * @returns An Observable that emits the created authentication method
    * @throws {MyAccountApiError}
    */
   enrollmentVerify(
@@ -268,6 +324,8 @@ export interface ObservableMyAccountApiClient {
    * This feature is currently in [Beta](https://auth0.com/docs/troubleshoot/product-lifecycle/product-release-stages#beta).
    * It might change before General Availability, and Auth0 does not support beta functionality for
    * production use. The feature must be enabled for your tenant.
+   * @param options Which profile fields to include or exclude
+   * @returns An Observable that emits the user profile
    * @throws {MyAccountApiError}
    */
   getUserProfile(options?: GetUserProfileOptions): Observable<UserProfile>;
@@ -282,6 +340,8 @@ export interface ObservableMyAccountApiClient {
    * This feature is currently in [Beta](https://auth0.com/docs/troubleshoot/product-lifecycle/product-release-stages#beta).
    * It might change before General Availability, and Auth0 does not support beta functionality for
    * production use. The feature must be enabled for your tenant.
+   * @param data The profile fields to update
+   * @returns An Observable that emits the updated profile
    * @throws {MyAccountApiError}
    */
   updateUserProfile(data: UpdateUserProfileRequest): Observable<UserProfile>;

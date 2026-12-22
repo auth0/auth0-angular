@@ -41,6 +41,20 @@ const waitUntil =
   <TSource>(source$: Observable<TSource>) =>
     source$.pipe(mergeMap((value) => signal$.pipe(first(), mapTo(value))));
 
+/**
+ * Attaches an access token to outgoing HTTP requests that match the
+ * `httpInterceptor.allowedList` in the SDK configuration. Requests that do not
+ * match are sent unchanged.
+ *
+ * @example
+ * ```ts
+ * providers: [
+ *   { provide: HTTP_INTERCEPTORS, useClass: AuthHttpInterceptor, multi: true },
+ * ]
+ * ```
+ *
+ * @category HTTP Interceptor
+ */
 @Injectable()
 export class AuthHttpInterceptor implements HttpInterceptor {
   constructor(
@@ -50,6 +64,14 @@ export class AuthHttpInterceptor implements HttpInterceptor {
     private authService: AuthService
   ) {}
 
+  /**
+   * Adds the access token to the request if its URL and method match an entry
+   * in the allowed list, then passes the request on.
+   *
+   * @param req The outgoing request
+   * @param next The next handler in the interceptor chain
+   * @returns An Observable of the HTTP events for the request
+   */
   intercept(
     req: HttpRequest<any>,
     next: HttpHandler

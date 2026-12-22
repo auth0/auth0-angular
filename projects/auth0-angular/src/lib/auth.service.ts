@@ -71,6 +71,25 @@ import {
   RedirectLoginOptions,
 } from './interfaces';
 
+/**
+ * The main service of the SDK. Inject it to log users in and out, read the
+ * authentication state as Observables, and get access tokens.
+ *
+ * @typeParam TAppState The shape of the `appState` stored before a redirect and returned by `appState$`
+ *
+ * @example
+ * ```ts
+ * export class AppComponent {
+ *   constructor(public auth: AuthService) {}
+ *
+ *   login() {
+ *     this.auth.loginWithRedirect().subscribe();
+ *   }
+ * }
+ * ```
+ *
+ * @category Service & State
+ */
 @Injectable({
   providedIn: 'root',
 })
@@ -83,36 +102,55 @@ export class AuthService<TAppState extends AppState = AppState>
   private ngUnsubscribe$ = new Subject<void>();
   /**
    * Emits boolean values indicating the loading state of the SDK.
+   *
+   * @category Auth State
    */
   readonly isLoading$ = this.authState.isLoading$;
 
   /**
    * Emits boolean values indicating the authentication state of the user. If `true`, it means a user has authenticated.
    * This depends on the value of `isLoading$`, so there is no need to manually check the loading state of the SDK.
+   *
+   * @category Auth State
    */
   readonly isAuthenticated$ = this.authState.isAuthenticated$;
 
   /**
    * Emits details about the authenticated user, or null if not authenticated.
+   *
+   * @category Auth State
    */
   readonly user$ = this.authState.user$;
 
   /**
    * Emits ID token claims when authenticated, or null if not authenticated.
+   *
+   * @category Auth State
    */
   readonly idTokenClaims$ = this.authState.idTokenClaims$;
 
   /**
    * Emits errors that occur during login, or when checking for an active session on startup.
+   *
+   * @category Auth State
    */
   readonly error$ = this.authState.error$;
 
   /**
    * Emits the value (if any) that was passed to the `loginWithRedirect` method call
    * but only **after** `handleRedirectCallback` is first called
+   *
+   * @category Auth State
    */
   readonly appState$ = this.appStateSubject$.asObservable();
 
+  /**
+   * Created by Angular's dependency injection, do not call it directly.
+   * Starts checking for an existing session, or handles the redirect callback
+   * when the page was opened by one.
+   *
+   * @category Advanced
+   */
   constructor(
     @Inject(Auth0ClientService) private auth0Client: Auth0Client,
     private configFactory: AuthClientConfig,
@@ -148,6 +186,8 @@ export class AuthService<TAppState extends AppState = AppState>
 
   /**
    * Called when the service is destroyed
+   *
+   * @category Advanced
    */
   ngOnDestroy(): void {
     // https://stackoverflow.com/a/41177163
@@ -165,6 +205,10 @@ export class AuthService<TAppState extends AppState = AppState>
    * parameters will be auto-generated.
    *
    * @param options The login options
+   *
+   * @returns An Observable that completes once the browser has been redirected to Auth0
+   *
+   * @category Authentication
    */
   loginWithRedirect(
     options?: RedirectLoginOptions<TAppState>
@@ -191,6 +235,10 @@ export class AuthService<TAppState extends AppState = AppState>
    * with the details of the connected account.
    *
    * @param options The connect account options
+   *
+   * @returns An Observable that completes once the browser has been redirected to connect the account
+   *
+   * @category Authentication
    */
   connectAccountWithRedirect(
     options: RedirectConnectAccountOptions<TAppState>
@@ -214,6 +262,10 @@ export class AuthService<TAppState extends AppState = AppState>
    *
    * @param options The login options
    * @param config Configuration for the popup window
+   *
+   * @returns An Observable that completes once the user has logged in and the authentication state is refreshed
+   *
+   * @category Authentication
    */
   loginWithPopup(
     options?: PopupLoginOptions,
@@ -240,6 +292,10 @@ export class AuthService<TAppState extends AppState = AppState>
    * [Read more about how Logout works at Auth0](https://auth0.com/docs/logout).
    *
    * @param options The logout options
+   *
+   * @returns An Observable that completes once the application session is cleared
+   *
+   * @category Authentication
    */
   logout(options?: LogoutOptions): Observable<void> {
     return from(
@@ -273,6 +329,10 @@ export class AuthService<TAppState extends AppState = AppState>
    * To terminate the user's session with a redirect, use `logout` instead.
    *
    * @param options Identifies which refresh token to revoke. Defaults to the audience configured in `authorizationParams`.
+   *
+   * @returns An Observable that completes once the refresh token has been revoked
+   *
+   * @category Tokens
    */
   revokeRefreshToken(options?: RevokeRefreshTokenOptions): Observable<void> {
     return of(this.auth0Client).pipe(
@@ -292,6 +352,9 @@ export class AuthService<TAppState extends AppState = AppState>
    * Fetches a new access token and returns the response from the /oauth/token endpoint, omitting the refresh token.
    *
    * @param options The options for configuring the token fetch.
+   * @returns An Observable that emits the full response from the token endpoint, or `undefined` if no token is available
+   *
+   * @category Tokens
    */
   getAccessTokenSilently(
     options: GetTokenSilentlyOptions & { detailedResponse: true }
@@ -301,6 +364,9 @@ export class AuthService<TAppState extends AppState = AppState>
    * Fetches a new access token and returns it.
    *
    * @param options The options for configuring the token fetch.
+   * @returns An Observable that emits the access token, or `undefined` if no token is available
+   *
+   * @category Tokens
    */
   getAccessTokenSilently(
     options?: GetTokenSilentlyOptions
@@ -332,6 +398,10 @@ export class AuthService<TAppState extends AppState = AppState>
    * cookies by default (Safari, Brave, etc).
    *
    * @param options The options for configuring the token fetch.
+   *
+   * @returns An Observable that emits the access token, or the full token response when `detailedResponse` is `true`, or `undefined` if no token is available
+   *
+   * @category Tokens
    */
   getAccessTokenSilently(
     options: GetTokenSilentlyOptions = {}
@@ -363,7 +433,7 @@ export class AuthService<TAppState extends AppState = AppState>
 
   /**
    * ```js
-   * getTokenWithPopup(options).subscribe(token => ...)
+   * getAccessTokenWithPopup(options).subscribe(token => ...)
    * ```
    *
    * Get an access token interactively.
@@ -372,6 +442,11 @@ export class AuthService<TAppState extends AppState = AppState>
    * provided as arguments. Random and secure `state` and `nonce`
    * parameters will be auto-generated. If the response is successful,
    * results will be valid according to their expiration times.
+   *
+   * @param options The options for configuring the token fetch.
+   * @returns An Observable that emits the access token, or `undefined` if no token was returned
+   *
+   * @category Tokens
    */
   getAccessTokenWithPopup(
     options?: GetTokenWithPopupOptions
@@ -414,6 +489,8 @@ export class AuthService<TAppState extends AppState = AppState>
    *
    * @param options The options required to perform the token exchange
    * @returns An Observable that emits the token endpoint response containing Auth0 tokens
+   *
+   * @category Tokens
    */
   loginWithCustomTokenExchange(
     options: CustomTokenExchangeOptions
@@ -446,6 +523,10 @@ export class AuthService<TAppState extends AppState = AppState>
    * Calling this method also refreshes the authentication and user states.
    *
    * @param url The URL to that should be used to retrieve the `state` and `code` values. Defaults to `window.location.href` if not given.
+   *
+   * @returns An Observable that emits the result of handling the redirect, either a login or a connect account result
+   *
+   * @category Authentication
    */
   handleRedirectCallback(
     url?: string
@@ -489,6 +570,8 @@ export class AuthService<TAppState extends AppState = AppState>
    *
    * @param id Optional identifier for the domain. If not provided, uses the default domain.
    * @returns An Observable that emits the DPoP nonce string or undefined if not available.
+   *
+   * @category Advanced
    */
   getDpopNonce(id?: string): Observable<string | undefined> {
     return from(this.auth0Client.getDpopNonce(id));
@@ -505,6 +588,8 @@ export class AuthService<TAppState extends AppState = AppState>
    * @param nonce The DPoP nonce value to set.
    * @param id Optional identifier for the domain. If not provided, uses the default domain.
    * @returns An Observable that completes when the nonce is set.
+   *
+   * @category Advanced
    */
   setDpopNonce(nonce: string, id?: string): Observable<void> {
     return from(this.auth0Client.setDpopNonce(nonce, id));
@@ -525,6 +610,8 @@ export class AuthService<TAppState extends AppState = AppState>
    * @param params.nonce Optional DPoP nonce from the authorization server
    * @param params.accessToken The access token to bind to the proof
    * @returns An Observable that emits the generated DPoP proof as a JWT string.
+   *
+   * @category Advanced
    */
   generateDpopProof(params: {
     url: string;
@@ -546,6 +633,8 @@ export class AuthService<TAppState extends AppState = AppState>
    *
    * @param config Optional configuration for the fetcher
    * @returns A Fetcher instance configured with the Auth0 client.
+   *
+   * @category Advanced
    */
   createFetcher<TOutput extends CustomFetchMinimalOutput = Response>(
     config?: FetcherConfig<TOutput>
@@ -558,6 +647,8 @@ export class AuthService<TAppState extends AppState = AppState>
    *
    * These methods are available after `getAccessTokenSilently` throws an `MfaRequiredError`.
    * Use the `mfa_token` from the error to call these methods.
+   *
+   * @category Sub-clients
    */
   readonly mfa: ObservableMfaApiClient = {
     getAuthenticators: (mfaToken: string) =>
@@ -581,6 +672,8 @@ export class AuthService<TAppState extends AppState = AppState>
    * Methods that return tokens update the authentication state on success to
    * ensure consistency with the standard authentication flows. The challenge
    * methods do not change the authentication state.
+   *
+   * @category Sub-clients
    */
   readonly passkey: ObservablePasskeyApiClient = {
     signup: (options: PasskeySignupOptions) =>
@@ -667,6 +760,8 @@ export class AuthService<TAppState extends AppState = AppState>
    * Requires an access token with the appropriate
    * `read/create/update/delete:me:authentication_methods` scopes, and
    * `read:me:profile` / `update:me:profile` for the profile methods.
+   *
+   * @category Sub-clients
    */
   readonly myAccount: ObservableMyAccountApiClient = {
     getFactors: () => from(this.auth0Client.myAccount.getFactors()),

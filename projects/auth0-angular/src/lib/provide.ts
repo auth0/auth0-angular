@@ -14,13 +14,18 @@ import { AuthService } from './auth.service';
  * added to a component's providers array (this will result in a compile-time error).
  *
  * @param config The optional configuration for the SDK.
+ * @returns The environment providers the SDK needs
  *
  * @example
+ * ```ts
  * bootstrapApplication(AppComponent, {
  *   providers: [
  *     provideAuth0(),
  *   ],
  * });
+ * ```
+ *
+ * @category Getting Started
  */
 export function provideAuth0(config?: AuthConfig): EnvironmentProviders {
   return makeEnvironmentProviders([

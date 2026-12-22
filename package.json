@@ -18,7 +18,9 @@
     "e2e:headless": "ng e2e --no-watch --headless",
     "e2e:ci": "concurrently --raw --kill-others --success first npm:start:local:oidc npm:e2e:headless",
     "lint": "ng lint",
-    "docs": "typedoc",
+    "docs": "npm run docs:html && npm run docs:mintlify",
+    "docs:html": "typedoc",
+    "docs:mintlify": "typedoc --options ./typedoc.mintlify.js",
     "pretty-quick": "pretty-quick",
     "update-useragent": "node projects/auth0-angular/scripts/update-useragent.js",
     "server:api": "node api-server.js"
