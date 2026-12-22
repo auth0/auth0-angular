@@ -45,7 +45,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.config.ts",
 							"line": 22,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.config.ts#L22"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.config.ts#L22"
 						}
 					],
 					"type": {
@@ -64,7 +64,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.config.ts",
 							"line": 18,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.config.ts#L18"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.config.ts#L18"
 						}
 					],
 					"type": {
@@ -83,7 +83,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.config.ts",
 							"line": 23,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.config.ts#L23"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.config.ts#L23"
 						}
 					],
 					"type": {
@@ -102,7 +102,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.config.ts",
 							"line": 21,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.config.ts#L21"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.config.ts#L21"
 						}
 					],
 					"type": {
@@ -121,7 +121,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.config.ts",
 							"line": 19,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.config.ts#L19"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.config.ts#L19"
 						}
 					],
 					"type": {
@@ -140,7 +140,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.config.ts",
 							"line": 20,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.config.ts#L20"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.config.ts#L20"
 						}
 					],
 					"type": {
@@ -167,7 +167,7 @@
 					"fileName": "projects/auth0-angular/src/lib/auth.config.ts",
 					"line": 17,
 					"character": 18,
-					"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.config.ts#L17"
+					"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.config.ts#L17"
 				}
 			]
 		},
@@ -312,7 +312,7 @@
 							"fileName": "projects/auth0-angular/src/lib/abstract-navigator.ts",
 							"line": 18,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/abstract-navigator.ts#L18"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/abstract-navigator.ts#L18"
 						}
 					],
 					"signatures": [
@@ -327,7 +327,7 @@
 									"fileName": "projects/auth0-angular/src/lib/abstract-navigator.ts",
 									"line": 18,
 									"character": 2,
-									"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/abstract-navigator.ts#L18"
+									"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/abstract-navigator.ts#L18"
 								}
 							],
 							"parameters": [
@@ -386,7 +386,7 @@
 							"fileName": "projects/auth0-angular/src/lib/abstract-navigator.ts",
 							"line": 30,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/abstract-navigator.ts#L30"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/abstract-navigator.ts#L30"
 						}
 					],
 					"signatures": [
@@ -417,7 +417,7 @@
 									"fileName": "projects/auth0-angular/src/lib/abstract-navigator.ts",
 									"line": 30,
 									"character": 2,
-									"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/abstract-navigator.ts#L30"
+									"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/abstract-navigator.ts#L30"
 								}
 							],
 							"parameters": [
@@ -468,7 +468,7 @@
 					"fileName": "projects/auth0-angular/src/lib/abstract-navigator.ts",
 					"line": 15,
 					"character": 13,
-					"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/abstract-navigator.ts#L15"
+					"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/abstract-navigator.ts#L15"
 				}
 			]
 		},
@@ -573,7 +573,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.client.ts",
 							"line": 22,
 							"character": 9,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.client.ts#L22"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.client.ts#L22"
 						}
 					],
 					"signatures": [
@@ -648,7 +648,7 @@
 									"fileName": "projects/auth0-angular/src/lib/auth.client.ts",
 									"line": 22,
 									"character": 9,
-									"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.client.ts#L22"
+									"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.client.ts#L22"
 								}
 							],
 							"parameters": [
@@ -707,7 +707,7 @@
 					"fileName": "projects/auth0-angular/src/lib/auth.client.ts",
 					"line": 13,
 					"character": 13,
-					"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.client.ts#L13"
+					"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.client.ts#L13"
 				}
 			]
 		},
@@ -757,7 +757,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.config.ts",
 							"line": 261,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.config.ts#L261"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.config.ts#L261"
 						}
 					],
 					"signatures": [
@@ -772,7 +772,7 @@
 									"fileName": "projects/auth0-angular/src/lib/auth.config.ts",
 									"line": 261,
 									"character": 2,
-									"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.config.ts#L261"
+									"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.config.ts#L261"
 								}
 							],
 							"parameters": [
@@ -812,7 +812,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.config.ts",
 							"line": 281,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.config.ts#L281"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.config.ts#L281"
 						}
 					],
 					"signatures": [
@@ -846,7 +846,7 @@
 									"fileName": "projects/auth0-angular/src/lib/auth.config.ts",
 									"line": 281,
 									"character": 2,
-									"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.config.ts#L281"
+									"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.config.ts#L281"
 								}
 							],
 							"type": {
@@ -869,7 +869,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.config.ts",
 							"line": 272,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.config.ts#L272"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.config.ts#L272"
 						}
 					],
 					"signatures": [
@@ -892,7 +892,7 @@
 									"fileName": "projects/auth0-angular/src/lib/auth.config.ts",
 									"line": 272,
 									"character": 2,
-									"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.config.ts#L272"
+									"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.config.ts#L272"
 								}
 							],
 							"parameters": [
@@ -946,7 +946,7 @@
 					"fileName": "projects/auth0-angular/src/lib/auth.config.ts",
 					"line": 258,
 					"character": 13,
-					"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.config.ts#L258"
+					"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.config.ts#L258"
 				}
 			]
 		},
@@ -1595,7 +1595,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.guard.ts",
 							"line": 30,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.guard.ts#L30"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.guard.ts#L30"
 						}
 					],
 					"signatures": [
@@ -1610,7 +1610,7 @@
 									"fileName": "projects/auth0-angular/src/lib/auth.guard.ts",
 									"line": 30,
 									"character": 2,
-									"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.guard.ts#L30"
+									"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.guard.ts#L30"
 								}
 							],
 							"parameters": [
@@ -1648,7 +1648,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.guard.ts",
 							"line": 52,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.guard.ts#L52"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.guard.ts#L52"
 						}
 					],
 					"signatures": [
@@ -1690,7 +1690,7 @@
 									"fileName": "projects/auth0-angular/src/lib/auth.guard.ts",
 									"line": 52,
 									"character": 2,
-									"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.guard.ts#L52"
+									"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.guard.ts#L52"
 								}
 							],
 							"parameters": [
@@ -1775,7 +1775,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.guard.ts",
 							"line": 67,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.guard.ts#L67"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.guard.ts#L67"
 						}
 					],
 					"signatures": [
@@ -1817,7 +1817,7 @@
 									"fileName": "projects/auth0-angular/src/lib/auth.guard.ts",
 									"line": 67,
 									"character": 2,
-									"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.guard.ts#L67"
+									"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.guard.ts#L67"
 								}
 							],
 							"parameters": [
@@ -1902,7 +1902,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.guard.ts",
 							"line": 40,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.guard.ts#L40"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.guard.ts#L40"
 						}
 					],
 					"signatures": [
@@ -1944,7 +1944,7 @@
 									"fileName": "projects/auth0-angular/src/lib/auth.guard.ts",
 									"line": 40,
 									"character": 2,
-									"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.guard.ts#L40"
+									"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.guard.ts#L40"
 								}
 							],
 							"parameters": [
@@ -2043,7 +2043,7 @@
 					"fileName": "projects/auth0-angular/src/lib/auth.guard.ts",
 					"line": 29,
 					"character": 13,
-					"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.guard.ts#L29"
+					"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.guard.ts#L29"
 				}
 			]
 		},
@@ -2101,7 +2101,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.interceptor.ts",
 							"line": 60,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.interceptor.ts#L60"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.interceptor.ts#L60"
 						}
 					],
 					"signatures": [
@@ -2116,7 +2116,7 @@
 									"fileName": "projects/auth0-angular/src/lib/auth.interceptor.ts",
 									"line": 60,
 									"character": 2,
-									"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.interceptor.ts#L60"
+									"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.interceptor.ts#L60"
 								}
 							],
 							"parameters": [
@@ -2197,7 +2197,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.interceptor.ts",
 							"line": 75,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.interceptor.ts#L75"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.interceptor.ts#L75"
 						}
 					],
 					"signatures": [
@@ -2231,7 +2231,7 @@
 									"fileName": "projects/auth0-angular/src/lib/auth.interceptor.ts",
 									"line": 75,
 									"character": 2,
-									"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.interceptor.ts#L75"
+									"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.interceptor.ts#L75"
 								}
 							],
 							"parameters": [
@@ -2353,7 +2353,7 @@
 					"fileName": "projects/auth0-angular/src/lib/auth.interceptor.ts",
 					"line": 59,
 					"character": 13,
-					"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.interceptor.ts#L59"
+					"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.interceptor.ts#L59"
 				}
 			],
 			"implementedTypes": [
@@ -2455,7 +2455,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.module.ts",
 							"line": 36,
 							"character": 9,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.module.ts#L36"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.module.ts#L36"
 						}
 					],
 					"signatures": [
@@ -2489,7 +2489,7 @@
 									"fileName": "projects/auth0-angular/src/lib/auth.module.ts",
 									"line": 36,
 									"character": 9,
-									"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.module.ts#L36"
+									"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.module.ts#L36"
 								}
 							],
 							"parameters": [
@@ -2558,7 +2558,7 @@
 					"fileName": "projects/auth0-angular/src/lib/auth.module.ts",
 					"line": 28,
 					"character": 13,
-					"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.module.ts#L28"
+					"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.module.ts#L28"
 				}
 			]
 		},
@@ -2608,7 +2608,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
 							"line": 154,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.service.ts#L154"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.service.ts#L154"
 						}
 					],
 					"signatures": [
@@ -2642,7 +2642,7 @@
 									"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
 									"line": 154,
 									"character": 2,
-									"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.service.ts#L154"
+									"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.service.ts#L154"
 								}
 							],
 							"typeParameters": [
@@ -2811,7 +2811,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
 							"line": 145,
 							"character": 11,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.service.ts#L145"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.service.ts#L145"
 						}
 					],
 					"type": {
@@ -2868,7 +2868,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
 							"line": 137,
 							"character": 11,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.service.ts#L137"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.service.ts#L137"
 						}
 					],
 					"type": {
@@ -2927,7 +2927,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
 							"line": 130,
 							"character": 11,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.service.ts#L130"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.service.ts#L130"
 						}
 					],
 					"type": {
@@ -3011,7 +3011,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
 							"line": 116,
 							"character": 11,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.service.ts#L116"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.service.ts#L116"
 						}
 					],
 					"type": {
@@ -3064,7 +3064,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
 							"line": 108,
 							"character": 11,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.service.ts#L108"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.service.ts#L108"
 						}
 					],
 					"type": {
@@ -3141,7 +3141,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
 							"line": 653,
 							"character": 11,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.service.ts#L653"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.service.ts#L653"
 						}
 					],
 					"type": {
@@ -3232,7 +3232,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
 							"line": 766,
 							"character": 11,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.service.ts#L766"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.service.ts#L766"
 						}
 					],
 					"type": {
@@ -3323,7 +3323,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
 							"line": 678,
 							"character": 11,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.service.ts#L678"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.service.ts#L678"
 						}
 					],
 					"type": {
@@ -3366,7 +3366,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
 							"line": 123,
 							"character": 11,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.service.ts#L123"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.service.ts#L123"
 						}
 					],
 					"type": {
@@ -3413,7 +3413,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
 							"line": 243,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.service.ts#L243"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.service.ts#L243"
 						}
 					],
 					"signatures": [
@@ -3476,7 +3476,7 @@
 									"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
 									"line": 243,
 									"character": 2,
-									"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.service.ts#L243"
+									"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.service.ts#L243"
 								}
 							],
 							"parameters": [
@@ -3542,7 +3542,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
 							"line": 639,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.service.ts#L639"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.service.ts#L639"
 						}
 					],
 					"signatures": [
@@ -3589,7 +3589,7 @@
 									"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
 									"line": 639,
 									"character": 2,
-									"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.service.ts#L639"
+									"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.service.ts#L639"
 								}
 							],
 							"typeParameters": [
@@ -3680,7 +3680,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
 							"line": 616,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.service.ts#L616"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.service.ts#L616"
 						}
 					],
 					"signatures": [
@@ -3727,7 +3727,7 @@
 									"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
 									"line": 616,
 									"character": 2,
-									"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.service.ts#L616"
+									"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.service.ts#L616"
 								}
 							],
 							"parameters": [
@@ -3773,7 +3773,7 @@
 															"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
 															"line": 620,
 															"character": 4,
-															"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.service.ts#L620"
+															"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.service.ts#L620"
 														}
 													],
 													"type": {
@@ -3800,7 +3800,7 @@
 															"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
 															"line": 618,
 															"character": 4,
-															"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.service.ts#L618"
+															"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.service.ts#L618"
 														}
 													],
 													"type": {
@@ -3829,7 +3829,7 @@
 															"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
 															"line": 619,
 															"character": 4,
-															"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.service.ts#L619"
+															"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.service.ts#L619"
 														}
 													],
 													"type": {
@@ -3856,7 +3856,7 @@
 															"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
 															"line": 617,
 															"character": 4,
-															"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.service.ts#L617"
+															"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.service.ts#L617"
 														}
 													],
 													"type": {
@@ -4016,19 +4016,19 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
 							"line": 359,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.service.ts#L359"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.service.ts#L359"
 						},
 						{
 							"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
 							"line": 371,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.service.ts#L371"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.service.ts#L371"
 						},
 						{
 							"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
 							"line": 406,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.service.ts#L406"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.service.ts#L406"
 						}
 					],
 					"signatures": [
@@ -4079,7 +4079,7 @@
 									"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
 									"line": 359,
 									"character": 2,
-									"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.service.ts#L359"
+									"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.service.ts#L359"
 								}
 							],
 							"parameters": [
@@ -4126,7 +4126,7 @@
 																	"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
 																	"line": 360,
 																	"character": 41,
-																	"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.service.ts#L360"
+																	"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.service.ts#L360"
 																}
 															],
 															"type": {
@@ -4228,7 +4228,7 @@
 									"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
 									"line": 371,
 									"character": 2,
-									"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.service.ts#L371"
+									"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.service.ts#L371"
 								}
 							],
 							"parameters": [
@@ -4295,7 +4295,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
 							"line": 451,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.service.ts#L451"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.service.ts#L451"
 						}
 					],
 					"signatures": [
@@ -4374,7 +4374,7 @@
 									"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
 									"line": 451,
 									"character": 2,
-									"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.service.ts#L451"
+									"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.service.ts#L451"
 								}
 							],
 							"parameters": [
@@ -4441,7 +4441,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
 							"line": 576,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.service.ts#L576"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.service.ts#L576"
 						}
 					],
 					"signatures": [
@@ -4488,7 +4488,7 @@
 									"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
 									"line": 576,
 									"character": 2,
-									"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.service.ts#L576"
+									"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.service.ts#L576"
 								}
 							],
 							"parameters": [
@@ -4553,7 +4553,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
 							"line": 531,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.service.ts#L531"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.service.ts#L531"
 						}
 					],
 					"signatures": [
@@ -4608,7 +4608,7 @@
 									"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
 									"line": 531,
 									"character": 2,
-									"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.service.ts#L531"
+									"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.service.ts#L531"
 								}
 							],
 							"parameters": [
@@ -4725,7 +4725,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
 							"line": 495,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.service.ts#L495"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.service.ts#L495"
 						}
 					],
 					"signatures": [
@@ -4820,7 +4820,7 @@
 									"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
 									"line": 495,
 									"character": 2,
-									"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.service.ts#L495"
+									"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.service.ts#L495"
 								}
 							],
 							"parameters": [
@@ -4878,7 +4878,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
 							"line": 270,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.service.ts#L270"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.service.ts#L270"
 						}
 					],
 					"signatures": [
@@ -4929,7 +4929,15 @@
 										"content": [
 											{
 												"kind": "text",
-												"text": "An Observable that completes once the user has logged in and the authentication state is refreshed"
+												"text": "An Observable that completes once the user has logged in, which triggers a refresh of the authentication state (observe "
+											},
+											{
+												"kind": "code",
+												"text": "`user$`"
+											},
+											{
+												"kind": "text",
+												"text": " for the updated user)"
 											}
 										]
 									},
@@ -4949,7 +4957,7 @@
 									"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
 									"line": 270,
 									"character": 2,
-									"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.service.ts#L270"
+									"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.service.ts#L270"
 								}
 							],
 							"parameters": [
@@ -5030,7 +5038,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
 							"line": 213,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.service.ts#L213"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.service.ts#L213"
 						}
 					],
 					"signatures": [
@@ -5101,7 +5109,7 @@
 									"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
 									"line": 213,
 									"character": 2,
-									"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.service.ts#L213"
+									"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.service.ts#L213"
 								}
 							],
 							"parameters": [
@@ -5169,7 +5177,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
 							"line": 300,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.service.ts#L300"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.service.ts#L300"
 						}
 					],
 					"signatures": [
@@ -5264,7 +5272,7 @@
 									"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
 									"line": 300,
 									"character": 2,
-									"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.service.ts#L300"
+									"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.service.ts#L300"
 								}
 							],
 							"parameters": [
@@ -5322,7 +5330,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
 							"line": 192,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.service.ts#L192"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.service.ts#L192"
 						}
 					],
 					"signatures": [
@@ -5356,7 +5364,7 @@
 									"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
 									"line": 192,
 									"character": 2,
-									"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.service.ts#L192"
+									"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.service.ts#L192"
 								}
 							],
 							"type": {
@@ -5387,7 +5395,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
 							"line": 337,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.service.ts#L337"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.service.ts#L337"
 						}
 					],
 					"signatures": [
@@ -5506,7 +5514,7 @@
 									"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
 									"line": 337,
 									"character": 2,
-									"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.service.ts#L337"
+									"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.service.ts#L337"
 								}
 							],
 							"parameters": [
@@ -5572,7 +5580,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
 							"line": 594,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.service.ts#L594"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.service.ts#L594"
 						}
 					],
 					"signatures": [
@@ -5619,7 +5627,7 @@
 									"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
 									"line": 594,
 									"character": 2,
-									"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.service.ts#L594"
+									"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.service.ts#L594"
 								}
 							],
 							"parameters": [
@@ -5781,7 +5789,7 @@
 					"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
 					"line": 96,
 					"character": 13,
-					"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.service.ts#L96"
+					"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.service.ts#L96"
 				}
 			],
 			"typeParameters": [
@@ -5875,7 +5883,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.state.ts",
 							"line": 114,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.state.ts#L114"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.state.ts#L114"
 						}
 					],
 					"signatures": [
@@ -5890,7 +5898,7 @@
 									"fileName": "projects/auth0-angular/src/lib/auth.state.ts",
 									"line": 114,
 									"character": 2,
-									"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.state.ts#L114"
+									"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.state.ts#L114"
 								}
 							],
 							"parameters": [
@@ -5943,7 +5951,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.state.ts",
 							"line": 112,
 							"character": 18,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.state.ts#L112"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.state.ts#L112"
 						}
 					],
 					"type": {
@@ -5991,7 +5999,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.state.ts",
 							"line": 103,
 							"character": 11,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.state.ts#L103"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.state.ts#L103"
 						}
 					],
 					"type": {
@@ -6064,7 +6072,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.state.ts",
 							"line": 85,
 							"character": 11,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.state.ts#L85"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.state.ts#L85"
 						}
 					],
 					"type": {
@@ -6107,7 +6115,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.state.ts",
 							"line": 37,
 							"character": 18,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.state.ts#L37"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.state.ts#L37"
 						}
 					],
 					"type": {
@@ -6149,7 +6157,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.state.ts",
 							"line": 93,
 							"character": 11,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.state.ts#L93"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.state.ts#L93"
 						}
 					],
 					"type": {
@@ -6198,7 +6206,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.state.ts",
 							"line": 129,
 							"character": 9,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.state.ts#L129"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.state.ts#L129"
 						}
 					],
 					"signatures": [
@@ -6245,7 +6253,7 @@
 									"fileName": "projects/auth0-angular/src/lib/auth.state.ts",
 									"line": 129,
 									"character": 9,
-									"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.state.ts#L129"
+									"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.state.ts#L129"
 								}
 							],
 							"type": {
@@ -6268,7 +6276,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.state.ts",
 							"line": 138,
 							"character": 9,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.state.ts#L138"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.state.ts#L138"
 						}
 					],
 					"signatures": [
@@ -6291,7 +6299,7 @@
 									"fileName": "projects/auth0-angular/src/lib/auth.state.ts",
 									"line": 138,
 									"character": 9,
-									"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.state.ts#L138"
+									"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.state.ts#L138"
 								}
 							],
 							"parameters": [
@@ -6335,7 +6343,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.state.ts",
 							"line": 147,
 							"character": 9,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.state.ts#L147"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.state.ts#L147"
 						}
 					],
 					"signatures": [
@@ -6366,7 +6374,7 @@
 									"fileName": "projects/auth0-angular/src/lib/auth.state.ts",
 									"line": 147,
 									"character": 9,
-									"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.state.ts#L147"
+									"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.state.ts#L147"
 								}
 							],
 							"parameters": [
@@ -6410,7 +6418,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.state.ts",
 							"line": 121,
 							"character": 9,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.state.ts#L121"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.state.ts#L121"
 						}
 					],
 					"signatures": [
@@ -6433,7 +6441,7 @@
 									"fileName": "projects/auth0-angular/src/lib/auth.state.ts",
 									"line": 121,
 									"character": 9,
-									"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.state.ts#L121"
+									"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.state.ts#L121"
 								}
 							],
 							"parameters": [
@@ -6497,7 +6505,7 @@
 					"fileName": "projects/auth0-angular/src/lib/auth.state.ts",
 					"line": 28,
 					"character": 13,
-					"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.state.ts#L28"
+					"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.state.ts#L28"
 				}
 			]
 		},
@@ -20843,7 +20851,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.config.ts",
 							"line": 184,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.config.ts#L184"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.config.ts#L184"
 						}
 					],
 					"type": {
@@ -20874,7 +20882,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.config.ts",
 							"line": 189,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.config.ts#L189"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.config.ts#L189"
 						}
 					],
 					"type": {
@@ -20905,7 +20913,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.config.ts",
 							"line": 178,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.config.ts#L178"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.config.ts#L178"
 						}
 					],
 					"type": {
@@ -20929,7 +20937,7 @@
 					"fileName": "projects/auth0-angular/src/lib/auth.config.ts",
 					"line": 173,
 					"character": 17,
-					"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.config.ts#L173"
+					"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.config.ts#L173"
 				}
 			],
 			"indexSignatures": [
@@ -20952,7 +20960,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.config.ts",
 							"line": 194,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.config.ts#L194"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.config.ts#L194"
 						}
 					],
 					"parameters": [
@@ -21599,7 +21607,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.config.ts",
 							"line": 154,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.config.ts#L154"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.config.ts#L154"
 						}
 					],
 					"type": {
@@ -21628,7 +21636,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.config.ts",
 							"line": 148,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.config.ts#L148"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.config.ts#L148"
 						}
 					],
 					"type": {
@@ -22276,7 +22284,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.config.ts",
 							"line": 142,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.config.ts#L142"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.config.ts#L142"
 						}
 					],
 					"type": {
@@ -22794,7 +22802,7 @@
 					"fileName": "projects/auth0-angular/src/lib/auth.config.ts",
 					"line": 125,
 					"character": 17,
-					"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.config.ts#L125"
+					"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.config.ts#L125"
 				}
 			],
 			"extendedTypes": [
@@ -27615,7 +27623,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.config.ts",
 							"line": 61,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.config.ts#L61"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.config.ts#L61"
 						}
 					],
 					"type": {
@@ -27642,7 +27650,7 @@
 					"fileName": "projects/auth0-angular/src/lib/auth.config.ts",
 					"line": 55,
 					"character": 17,
-					"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.config.ts#L55"
+					"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.config.ts#L55"
 				}
 			]
 		},
@@ -27693,7 +27701,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.config.ts",
 							"line": 117,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.config.ts#L117"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.config.ts#L117"
 						}
 					],
 					"type": {
@@ -27722,7 +27730,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.config.ts",
 							"line": 110,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.config.ts#L110"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.config.ts#L110"
 						}
 					],
 					"type": {
@@ -27751,7 +27759,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.config.ts",
 							"line": 101,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.config.ts#L101"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.config.ts#L101"
 						}
 					],
 					"type": {
@@ -27813,7 +27821,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.config.ts",
 							"line": 83,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.config.ts#L83"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.config.ts#L83"
 						}
 					],
 					"type": {
@@ -27842,7 +27850,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.config.ts",
 							"line": 95,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.config.ts#L95"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.config.ts#L95"
 						}
 					],
 					"type": {
@@ -27900,7 +27908,7 @@
 					"fileName": "projects/auth0-angular/src/lib/auth.config.ts",
 					"line": 69,
 					"character": 17,
-					"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.config.ts#L69"
+					"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.config.ts#L69"
 				}
 			]
 		},
@@ -30308,7 +30316,7 @@
 					"fileName": "projects/auth0-angular/src/lib/interfaces.ts",
 					"line": 51,
 					"character": 17,
-					"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/interfaces.ts#L51"
+					"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/interfaces.ts#L51"
 				}
 			],
 			"extendedTypes": [
@@ -31517,7 +31525,7 @@
 							"fileName": "projects/auth0-angular/src/lib/interfaces.ts",
 							"line": 87,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/interfaces.ts#L87"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/interfaces.ts#L87"
 						}
 					],
 					"signatures": [
@@ -31546,7 +31554,14 @@
 									},
 									{
 										"tag": "@throws",
-										"content": []
+										"content": [
+											{
+												"kind": "inline-tag",
+												"tag": "@link",
+												"text": "MfaChallengeError",
+												"target": 901
+											}
+										]
 									}
 								]
 							},
@@ -31555,7 +31570,7 @@
 									"fileName": "projects/auth0-angular/src/lib/interfaces.ts",
 									"line": 87,
 									"character": 2,
-									"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/interfaces.ts#L87"
+									"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/interfaces.ts#L87"
 								}
 							],
 							"parameters": [
@@ -31613,7 +31628,7 @@
 							"fileName": "projects/auth0-angular/src/lib/interfaces.ts",
 							"line": 77,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/interfaces.ts#L77"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/interfaces.ts#L77"
 						}
 					],
 					"signatures": [
@@ -31642,7 +31657,14 @@
 									},
 									{
 										"tag": "@throws",
-										"content": []
+										"content": [
+											{
+												"kind": "inline-tag",
+												"tag": "@link",
+												"text": "MfaEnrollmentError",
+												"target": 885
+											}
+										]
 									}
 								]
 							},
@@ -31651,7 +31673,7 @@
 									"fileName": "projects/auth0-angular/src/lib/interfaces.ts",
 									"line": 77,
 									"character": 2,
-									"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/interfaces.ts#L77"
+									"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/interfaces.ts#L77"
 								}
 							],
 							"parameters": [
@@ -31709,7 +31731,7 @@
 							"fileName": "projects/auth0-angular/src/lib/interfaces.ts",
 							"line": 69,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/interfaces.ts#L69"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/interfaces.ts#L69"
 						}
 					],
 					"signatures": [
@@ -31738,7 +31760,14 @@
 									},
 									{
 										"tag": "@throws",
-										"content": []
+										"content": [
+											{
+												"kind": "inline-tag",
+												"tag": "@link",
+												"text": "MfaListAuthenticatorsError",
+												"target": 869
+											}
+										]
 									}
 								]
 							},
@@ -31747,7 +31776,7 @@
 									"fileName": "projects/auth0-angular/src/lib/interfaces.ts",
 									"line": 69,
 									"character": 2,
-									"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/interfaces.ts#L69"
+									"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/interfaces.ts#L69"
 								}
 							],
 							"parameters": [
@@ -31818,7 +31847,7 @@
 							"fileName": "projects/auth0-angular/src/lib/interfaces.ts",
 							"line": 98,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/interfaces.ts#L98"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/interfaces.ts#L98"
 						}
 					],
 					"signatures": [
@@ -31847,7 +31876,14 @@
 									},
 									{
 										"tag": "@throws",
-										"content": []
+										"content": [
+											{
+												"kind": "inline-tag",
+												"tag": "@link",
+												"text": "MfaEnrollmentFactorsError",
+												"target": 933
+											}
+										]
 									}
 								]
 							},
@@ -31856,7 +31892,7 @@
 									"fileName": "projects/auth0-angular/src/lib/interfaces.ts",
 									"line": 98,
 									"character": 2,
-									"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/interfaces.ts#L98"
+									"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/interfaces.ts#L98"
 								}
 							],
 							"parameters": [
@@ -31927,7 +31963,7 @@
 							"fileName": "projects/auth0-angular/src/lib/interfaces.ts",
 							"line": 109,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/interfaces.ts#L109"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/interfaces.ts#L109"
 						}
 					],
 					"signatures": [
@@ -32004,7 +32040,14 @@
 									},
 									{
 										"tag": "@throws",
-										"content": []
+										"content": [
+											{
+												"kind": "inline-tag",
+												"tag": "@link",
+												"text": "MfaVerifyError",
+												"target": 917
+											}
+										]
 									}
 								]
 							},
@@ -32013,7 +32056,7 @@
 									"fileName": "projects/auth0-angular/src/lib/interfaces.ts",
 									"line": 109,
 									"character": 2,
-									"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/interfaces.ts#L109"
+									"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/interfaces.ts#L109"
 								}
 							],
 							"parameters": [
@@ -32078,7 +32121,7 @@
 					"fileName": "projects/auth0-angular/src/lib/interfaces.ts",
 					"line": 61,
 					"character": 17,
-					"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/interfaces.ts#L61"
+					"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/interfaces.ts#L61"
 				}
 			]
 		},
@@ -32159,7 +32202,7 @@
 							"fileName": "projects/auth0-angular/src/lib/interfaces.ts",
 							"line": 279,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/interfaces.ts#L279"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/interfaces.ts#L279"
 						}
 					],
 					"signatures": [
@@ -32188,7 +32231,14 @@
 									},
 									{
 										"tag": "@throws",
-										"content": []
+										"content": [
+											{
+												"kind": "inline-tag",
+												"tag": "@link",
+												"text": "MyAccountApiError",
+												"target": 1017
+											}
+										]
 									}
 								]
 							},
@@ -32197,7 +32247,7 @@
 									"fileName": "projects/auth0-angular/src/lib/interfaces.ts",
 									"line": 279,
 									"character": 2,
-									"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/interfaces.ts#L279"
+									"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/interfaces.ts#L279"
 								}
 							],
 							"parameters": [
@@ -32251,7 +32301,7 @@
 							"fileName": "projects/auth0-angular/src/lib/interfaces.ts",
 							"line": 302,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/interfaces.ts#L302"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/interfaces.ts#L302"
 						}
 					],
 					"signatures": [
@@ -32312,7 +32362,14 @@
 									},
 									{
 										"tag": "@throws",
-										"content": []
+										"content": [
+											{
+												"kind": "inline-tag",
+												"tag": "@link",
+												"text": "MyAccountApiError",
+												"target": 1017
+											}
+										]
 									}
 								]
 							},
@@ -32321,7 +32378,7 @@
 									"fileName": "projects/auth0-angular/src/lib/interfaces.ts",
 									"line": 302,
 									"character": 2,
-									"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/interfaces.ts#L302"
+									"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/interfaces.ts#L302"
 								}
 							],
 							"parameters": [
@@ -32379,7 +32436,7 @@
 							"fileName": "projects/auth0-angular/src/lib/interfaces.ts",
 							"line": 313,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/interfaces.ts#L313"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/interfaces.ts#L313"
 						}
 					],
 					"signatures": [
@@ -32416,7 +32473,14 @@
 									},
 									{
 										"tag": "@throws",
-										"content": []
+										"content": [
+											{
+												"kind": "inline-tag",
+												"tag": "@link",
+												"text": "MyAccountApiError",
+												"target": 1017
+											}
+										]
 									}
 								]
 							},
@@ -32425,7 +32489,7 @@
 									"fileName": "projects/auth0-angular/src/lib/interfaces.ts",
 									"line": 313,
 									"character": 2,
-									"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/interfaces.ts#L313"
+									"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/interfaces.ts#L313"
 								}
 							],
 							"parameters": [
@@ -32483,7 +32547,7 @@
 							"fileName": "projects/auth0-angular/src/lib/interfaces.ts",
 							"line": 271,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/interfaces.ts#L271"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/interfaces.ts#L271"
 						}
 					],
 					"signatures": [
@@ -32512,7 +32576,14 @@
 									},
 									{
 										"tag": "@throws",
-										"content": []
+										"content": [
+											{
+												"kind": "inline-tag",
+												"tag": "@link",
+												"text": "MyAccountApiError",
+												"target": 1017
+											}
+										]
 									}
 								]
 							},
@@ -32521,7 +32592,7 @@
 									"fileName": "projects/auth0-angular/src/lib/interfaces.ts",
 									"line": 271,
 									"character": 2,
-									"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/interfaces.ts#L271"
+									"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/interfaces.ts#L271"
 								}
 							],
 							"parameters": [
@@ -32577,7 +32648,7 @@
 							"fileName": "projects/auth0-angular/src/lib/interfaces.ts",
 							"line": 261,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/interfaces.ts#L261"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/interfaces.ts#L261"
 						}
 					],
 					"signatures": [
@@ -32606,7 +32677,14 @@
 									},
 									{
 										"tag": "@throws",
-										"content": []
+										"content": [
+											{
+												"kind": "inline-tag",
+												"tag": "@link",
+												"text": "MyAccountApiError",
+												"target": 1017
+											}
+										]
 									}
 								]
 							},
@@ -32615,7 +32693,7 @@
 									"fileName": "projects/auth0-angular/src/lib/interfaces.ts",
 									"line": 261,
 									"character": 2,
-									"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/interfaces.ts#L261"
+									"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/interfaces.ts#L261"
 								}
 							],
 							"parameters": [
@@ -32678,7 +32756,7 @@
 							"fileName": "projects/auth0-angular/src/lib/interfaces.ts",
 							"line": 252,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/interfaces.ts#L252"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/interfaces.ts#L252"
 						}
 					],
 					"signatures": [
@@ -32707,7 +32785,14 @@
 									},
 									{
 										"tag": "@throws",
-										"content": []
+										"content": [
+											{
+												"kind": "inline-tag",
+												"tag": "@link",
+												"text": "MyAccountApiError",
+												"target": 1017
+											}
+										]
 									}
 								]
 							},
@@ -32716,7 +32801,7 @@
 									"fileName": "projects/auth0-angular/src/lib/interfaces.ts",
 									"line": 252,
 									"character": 2,
-									"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/interfaces.ts#L252"
+									"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/interfaces.ts#L252"
 								}
 							],
 							"type": {
@@ -32754,7 +32839,7 @@
 							"fileName": "projects/auth0-angular/src/lib/interfaces.ts",
 							"line": 331,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/interfaces.ts#L331"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/interfaces.ts#L331"
 						}
 					],
 					"signatures": [
@@ -32815,7 +32900,14 @@
 									},
 									{
 										"tag": "@throws",
-										"content": []
+										"content": [
+											{
+												"kind": "inline-tag",
+												"tag": "@link",
+												"text": "MyAccountApiError",
+												"target": 1017
+											}
+										]
 									}
 								]
 							},
@@ -32824,7 +32916,7 @@
 									"fileName": "projects/auth0-angular/src/lib/interfaces.ts",
 									"line": 331,
 									"character": 2,
-									"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/interfaces.ts#L331"
+									"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/interfaces.ts#L331"
 								}
 							],
 							"parameters": [
@@ -32884,7 +32976,7 @@
 							"fileName": "projects/auth0-angular/src/lib/interfaces.ts",
 							"line": 288,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/interfaces.ts#L288"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/interfaces.ts#L288"
 						}
 					],
 					"signatures": [
@@ -32913,7 +33005,14 @@
 									},
 									{
 										"tag": "@throws",
-										"content": []
+										"content": [
+											{
+												"kind": "inline-tag",
+												"tag": "@link",
+												"text": "MyAccountApiError",
+												"target": 1017
+											}
+										]
 									}
 								]
 							},
@@ -32922,7 +33021,7 @@
 									"fileName": "projects/auth0-angular/src/lib/interfaces.ts",
 									"line": 288,
 									"character": 2,
-									"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/interfaces.ts#L288"
+									"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/interfaces.ts#L288"
 								}
 							],
 							"parameters": [
@@ -32999,7 +33098,7 @@
 							"fileName": "projects/auth0-angular/src/lib/interfaces.ts",
 							"line": 347,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/interfaces.ts#L347"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/interfaces.ts#L347"
 						}
 					],
 					"signatures": [
@@ -33060,7 +33159,14 @@
 									},
 									{
 										"tag": "@throws",
-										"content": []
+										"content": [
+											{
+												"kind": "inline-tag",
+												"tag": "@link",
+												"text": "MyAccountApiError",
+												"target": 1017
+											}
+										]
 									}
 								]
 							},
@@ -33069,7 +33175,7 @@
 									"fileName": "projects/auth0-angular/src/lib/interfaces.ts",
 									"line": 347,
 									"character": 2,
-									"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/interfaces.ts#L347"
+									"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/interfaces.ts#L347"
 								}
 							],
 							"parameters": [
@@ -33138,7 +33244,7 @@
 					"fileName": "projects/auth0-angular/src/lib/interfaces.ts",
 					"line": 246,
 					"character": 17,
-					"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/interfaces.ts#L246"
+					"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/interfaces.ts#L246"
 				}
 			]
 		},
@@ -33267,7 +33373,7 @@
 							"fileName": "projects/auth0-angular/src/lib/interfaces.ts",
 							"line": 157,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/interfaces.ts#L157"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/interfaces.ts#L157"
 						}
 					],
 					"signatures": [
@@ -33378,8 +33484,14 @@
 										"tag": "@throws",
 										"content": [
 											{
+												"kind": "inline-tag",
+												"tag": "@link",
+												"text": "PasskeyError",
+												"target": 949
+											},
+											{
 												"kind": "text",
-												"text": "With code "
+												"text": " With code "
 											},
 											{
 												"kind": "code",
@@ -33407,8 +33519,14 @@
 										"tag": "@throws",
 										"content": [
 											{
+												"kind": "inline-tag",
+												"tag": "@link",
+												"text": "PasskeyGetTokenError",
+												"target": 983
+											},
+											{
 												"kind": "text",
-												"text": "If an OTP code is wrong and the session is still active ("
+												"text": " If an OTP code is wrong and the session is still active ("
 											},
 											{
 												"kind": "code",
@@ -33424,8 +33542,14 @@
 										"tag": "@throws",
 										"content": [
 											{
+												"kind": "inline-tag",
+												"tag": "@link",
+												"text": "GenericError",
+												"target": 535
+											},
+											{
 												"kind": "text",
-												"text": "If the token exchange fails"
+												"text": " If the token exchange fails"
 											}
 										]
 									}
@@ -33436,7 +33560,7 @@
 									"fileName": "projects/auth0-angular/src/lib/interfaces.ts",
 									"line": 157,
 									"character": 2,
-									"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/interfaces.ts#L157"
+									"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/interfaces.ts#L157"
 								}
 							],
 							"parameters": [
@@ -33476,7 +33600,7 @@
 															"fileName": "projects/auth0-angular/src/lib/interfaces.ts",
 															"line": 158,
 															"character": 4,
-															"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/interfaces.ts#L158"
+															"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/interfaces.ts#L158"
 														}
 													],
 													"type": {
@@ -33497,7 +33621,7 @@
 															"fileName": "projects/auth0-angular/src/lib/interfaces.ts",
 															"line": 159,
 															"character": 4,
-															"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/interfaces.ts#L159"
+															"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/interfaces.ts#L159"
 														}
 													],
 													"type": {
@@ -33551,7 +33675,7 @@
 							"fileName": "projects/auth0-angular/src/lib/interfaces.ts",
 							"line": 210,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/interfaces.ts#L210"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/interfaces.ts#L210"
 						}
 					],
 					"signatures": [
@@ -33638,8 +33762,14 @@
 										"tag": "@throws",
 										"content": [
 											{
+												"kind": "inline-tag",
+												"tag": "@link",
+												"text": "PasskeyError",
+												"target": 949
+											},
+											{
 												"kind": "text",
-												"text": "If WebAuthn is not supported in the browser"
+												"text": " If WebAuthn is not supported in the browser"
 											}
 										]
 									},
@@ -33647,8 +33777,14 @@
 										"tag": "@throws",
 										"content": [
 											{
+												"kind": "inline-tag",
+												"tag": "@link",
+												"text": "PasskeyChallengeError",
+												"target": 971
+											},
+											{
 												"kind": "text",
-												"text": "If the challenge request fails"
+												"text": " If the challenge request fails"
 											}
 										]
 									}
@@ -33659,7 +33795,7 @@
 									"fileName": "projects/auth0-angular/src/lib/interfaces.ts",
 									"line": 210,
 									"character": 2,
-									"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/interfaces.ts#L210"
+									"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/interfaces.ts#L210"
 								}
 							],
 							"parameters": [
@@ -33719,7 +33855,7 @@
 							"fileName": "projects/auth0-angular/src/lib/interfaces.ts",
 							"line": 192,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/interfaces.ts#L192"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/interfaces.ts#L192"
 						}
 					],
 					"signatures": [
@@ -33838,8 +33974,14 @@
 										"tag": "@throws",
 										"content": [
 											{
+												"kind": "inline-tag",
+												"tag": "@link",
+												"text": "PasskeyError",
+												"target": 949
+											},
+											{
 												"kind": "text",
-												"text": "If WebAuthn is not supported in the browser"
+												"text": " If WebAuthn is not supported in the browser"
 											}
 										]
 									},
@@ -33847,8 +33989,14 @@
 										"tag": "@throws",
 										"content": [
 											{
+												"kind": "inline-tag",
+												"tag": "@link",
+												"text": "PasskeyRegisterError",
+												"target": 959
+											},
+											{
 												"kind": "text",
-												"text": "If the challenge request fails"
+												"text": " If the challenge request fails"
 											}
 										]
 									}
@@ -33859,7 +34007,7 @@
 									"fileName": "projects/auth0-angular/src/lib/interfaces.ts",
 									"line": 192,
 									"character": 2,
-									"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/interfaces.ts#L192"
+									"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/interfaces.ts#L192"
 								}
 							],
 							"parameters": [
@@ -33917,7 +34065,7 @@
 							"fileName": "projects/auth0-angular/src/lib/interfaces.ts",
 							"line": 233,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/interfaces.ts#L233"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/interfaces.ts#L233"
 						}
 					],
 					"signatures": [
@@ -34052,8 +34200,14 @@
 										"tag": "@throws",
 										"content": [
 											{
+												"kind": "inline-tag",
+												"tag": "@link",
+												"text": "PasskeyError",
+												"target": 949
+											},
+											{
 												"kind": "text",
-												"text": "If WebAuthn is not supported in the browser"
+												"text": " If WebAuthn is not supported in the browser"
 											}
 										]
 									},
@@ -34061,8 +34215,14 @@
 										"tag": "@throws",
 										"content": [
 											{
+												"kind": "inline-tag",
+												"tag": "@link",
+												"text": "PasskeyError",
+												"target": 949
+											},
+											{
 												"kind": "text",
-												"text": "If the credential is invalid or a code in "
+												"text": " If the credential is invalid or a code in "
 											},
 											{
 												"kind": "code",
@@ -34078,8 +34238,14 @@
 										"tag": "@throws",
 										"content": [
 											{
+												"kind": "inline-tag",
+												"tag": "@link",
+												"text": "PasskeyGetTokenError",
+												"target": 983
+											},
+											{
 												"kind": "text",
-												"text": "If an OTP code is wrong and the session is still active ("
+												"text": " If an OTP code is wrong and the session is still active ("
 											},
 											{
 												"kind": "code",
@@ -34095,8 +34261,14 @@
 										"tag": "@throws",
 										"content": [
 											{
+												"kind": "inline-tag",
+												"tag": "@link",
+												"text": "GenericError",
+												"target": 535
+											},
+											{
 												"kind": "text",
-												"text": "If the token exchange fails"
+												"text": " If the token exchange fails"
 											}
 										]
 									}
@@ -34107,7 +34279,7 @@
 									"fileName": "projects/auth0-angular/src/lib/interfaces.ts",
 									"line": 233,
 									"character": 2,
-									"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/interfaces.ts#L233"
+									"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/interfaces.ts#L233"
 								}
 							],
 							"parameters": [
@@ -34173,7 +34345,7 @@
 							"fileName": "projects/auth0-angular/src/lib/interfaces.ts",
 							"line": 171,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/interfaces.ts#L171"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/interfaces.ts#L171"
 						}
 					],
 					"signatures": [
@@ -34218,15 +34390,36 @@
 									},
 									{
 										"tag": "@throws",
-										"content": []
+										"content": [
+											{
+												"kind": "inline-tag",
+												"tag": "@link",
+												"text": "PasskeyChallengeError",
+												"target": 971
+											}
+										]
 									},
 									{
 										"tag": "@throws",
-										"content": []
+										"content": [
+											{
+												"kind": "inline-tag",
+												"tag": "@link",
+												"text": "PasskeyGetTokenError",
+												"target": 983
+											}
+										]
 									},
 									{
 										"tag": "@throws",
-										"content": []
+										"content": [
+											{
+												"kind": "inline-tag",
+												"tag": "@link",
+												"text": "PasskeyError",
+												"target": 949
+											}
+										]
 									}
 								]
 							},
@@ -34235,7 +34428,7 @@
 									"fileName": "projects/auth0-angular/src/lib/interfaces.ts",
 									"line": 171,
 									"character": 2,
-									"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/interfaces.ts#L171"
+									"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/interfaces.ts#L171"
 								}
 							],
 							"parameters": [
@@ -34295,7 +34488,7 @@
 							"fileName": "projects/auth0-angular/src/lib/interfaces.ts",
 							"line": 139,
 							"character": 2,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/interfaces.ts#L139"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/interfaces.ts#L139"
 						}
 					],
 					"signatures": [
@@ -34356,19 +34549,47 @@
 									},
 									{
 										"tag": "@throws",
-										"content": []
+										"content": [
+											{
+												"kind": "inline-tag",
+												"tag": "@link",
+												"text": "PasskeyRegisterError",
+												"target": 959
+											}
+										]
 									},
 									{
 										"tag": "@throws",
-										"content": []
+										"content": [
+											{
+												"kind": "inline-tag",
+												"tag": "@link",
+												"text": "PasskeyVerificationRequiredError",
+												"target": 1001
+											}
+										]
 									},
 									{
 										"tag": "@throws",
-										"content": []
+										"content": [
+											{
+												"kind": "inline-tag",
+												"tag": "@link",
+												"text": "PasskeyGetTokenError",
+												"target": 983
+											}
+										]
 									},
 									{
 										"tag": "@throws",
-										"content": []
+										"content": [
+											{
+												"kind": "inline-tag",
+												"tag": "@link",
+												"text": "PasskeyError",
+												"target": 949
+											}
+										]
 									}
 								]
 							},
@@ -34377,7 +34598,7 @@
 									"fileName": "projects/auth0-angular/src/lib/interfaces.ts",
 									"line": 139,
 									"character": 2,
-									"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/interfaces.ts#L139"
+									"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/interfaces.ts#L139"
 								}
 							],
 							"parameters": [
@@ -34443,7 +34664,7 @@
 					"fileName": "projects/auth0-angular/src/lib/interfaces.ts",
 					"line": 124,
 					"character": 17,
-					"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/interfaces.ts#L124"
+					"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/interfaces.ts#L124"
 				}
 			]
 		},
@@ -43811,7 +44032,7 @@
 					"fileName": "projects/auth0-angular/src/lib/interfaces.ts",
 					"line": 42,
 					"character": 17,
-					"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/interfaces.ts#L42"
+					"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/interfaces.ts#L42"
 				}
 			],
 			"typeParameters": [
@@ -46760,7 +46981,7 @@
 					"fileName": "projects/auth0-angular/src/lib/auth.config.ts",
 					"line": 34,
 					"character": 12,
-					"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.config.ts#L34"
+					"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.config.ts#L34"
 				}
 			],
 			"type": {
@@ -47261,7 +47482,7 @@
 					"fileName": "projects/auth0-angular/src/lib/auth.config.ts",
 					"line": 162,
 					"character": 12,
-					"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.config.ts#L162"
+					"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.config.ts#L162"
 				}
 			],
 			"type": {
@@ -48549,7 +48770,7 @@
 					"fileName": "projects/auth0-angular/src/lib/auth.client.ts",
 					"line": 50,
 					"character": 13,
-					"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.client.ts#L50"
+					"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.client.ts#L50"
 				}
 			],
 			"type": {
@@ -48625,7 +48846,7 @@
 					"fileName": "projects/auth0-angular/src/lib/auth.config.ts",
 					"line": 211,
 					"character": 13,
-					"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.config.ts#L211"
+					"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.config.ts#L211"
 				}
 			],
 			"type": {
@@ -48788,7 +49009,7 @@
 					"fileName": "projects/auth0-angular/src/lib/functional.ts",
 					"line": 19,
 					"character": 13,
-					"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/functional.ts#L19"
+					"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/functional.ts#L19"
 				}
 			],
 			"signatures": [
@@ -48831,7 +49052,7 @@
 							"fileName": "projects/auth0-angular/src/lib/functional.ts",
 							"line": 19,
 							"character": 27,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/functional.ts#L19"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/functional.ts#L19"
 						}
 					],
 					"parameters": [
@@ -48916,7 +49137,7 @@
 					"fileName": "projects/auth0-angular/src/lib/functional.ts",
 					"line": 36,
 					"character": 13,
-					"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/functional.ts#L36"
+					"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/functional.ts#L36"
 				}
 			],
 			"signatures": [
@@ -48959,7 +49180,7 @@
 							"fileName": "projects/auth0-angular/src/lib/functional.ts",
 							"line": 36,
 							"character": 37,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/functional.ts#L36"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/functional.ts#L36"
 						}
 					],
 					"parameters": [
@@ -49289,7 +49510,7 @@
 					"fileName": "projects/auth0-angular/src/lib/auth.config.ts",
 					"line": 44,
 					"character": 16,
-					"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.config.ts#L44"
+					"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.config.ts#L44"
 				}
 			],
 			"signatures": [
@@ -49344,7 +49565,7 @@
 							"fileName": "projects/auth0-angular/src/lib/auth.config.ts",
 							"line": 44,
 							"character": 16,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/auth.config.ts#L44"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/auth.config.ts#L44"
 						}
 					],
 					"parameters": [
@@ -49395,7 +49616,7 @@
 					"fileName": "projects/auth0-angular/src/lib/provide.ts",
 					"line": 30,
 					"character": 16,
-					"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/provide.ts#L30"
+					"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/provide.ts#L30"
 				}
 			],
 			"signatures": [
@@ -49455,7 +49676,7 @@
 							"fileName": "projects/auth0-angular/src/lib/provide.ts",
 							"line": 30,
 							"character": 16,
-							"url": "https://github.com/auth0/auth0-angular/blob/e85cbec8c5d7c89eefde1414e74abdab9032b968/projects/auth0-angular/src/lib/provide.ts#L30"
+							"url": "https://github.com/auth0/auth0-angular/blob/536389a7e8979c3ac1e6d2429c4843344c47d83d/projects/auth0-angular/src/lib/provide.ts#L30"
 						}
 					],
 					"parameters": [
