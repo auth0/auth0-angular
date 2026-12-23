@@ -248,7 +248,7 @@ export class AuthService<TAppState extends AppState = AppState>
 
   /**
    * ```js
-   * await loginWithPopup(options);
+   * loginWithPopup(options).subscribe(() => ...)
    * ```
    *
    * Opens a popup with the `/authorize` URL using the parameters
@@ -362,7 +362,7 @@ export class AuthService<TAppState extends AppState = AppState>
    * third-party cookies by default (Safari, Brave, etc).
    *
    * @param options The options for configuring the token fetch.
-   * @returns An Observable that emits the full response from the token endpoint, or `undefined` if `cacheMode` is `'cache-only'` and there is no eligible cached token (a cached token with less than 60 seconds left is not eligible), or if the session expiry ceiling has been reached
+   * @returns An Observable that emits the detailed token response, which may come from the cache, or `undefined` if `cacheMode` is `'cache-only'` and there is no eligible cached token (a cached token with less than 60 seconds left is not eligible), or if the session expiry ceiling has been reached
    *
    * @category Tokens
    */
