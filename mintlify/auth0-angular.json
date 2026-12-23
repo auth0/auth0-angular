@@ -4038,7 +4038,7 @@
 										"content": [
 											{
 												"kind": "text",
-												"text": "An Observable that emits the full response from the token endpoint, or "
+												"text": "An Observable that emits the detailed token response, which may come from the cache, or "
 											},
 											{
 												"kind": "code",
@@ -4939,7 +4939,7 @@
 								"summary": [
 									{
 										"kind": "code",
-										"text": "```js\nawait loginWithPopup(options);\n```"
+										"text": "```js\nloginWithPopup(options).subscribe(() => ...)\n```"
 									},
 									{
 										"kind": "text",
