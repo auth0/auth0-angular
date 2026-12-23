@@ -5014,7 +5014,7 @@
 								"summary": [
 									{
 										"kind": "code",
-										"text": "```js\nloginWithPopup(options).subscribe(() => ...)\n```"
+										"text": "```js\nloginWithPopup(options).subscribe(() => {});\n```"
 									},
 									{
 										"kind": "text",
