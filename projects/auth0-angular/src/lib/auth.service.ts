@@ -248,7 +248,7 @@ export class AuthService<TAppState extends AppState = AppState>
 
   /**
    * ```js
-   * loginWithPopup(options).subscribe(() => ...)
+   * loginWithPopup(options).subscribe(() => {});
    * ```
    *
    * Opens a popup with the `/authorize` URL using the parameters
