@@ -3367,7 +3367,15 @@
 										"content": [
 											{
 												"kind": "text",
-												"text": "An Observable that completes once the redirect to connect the account has started"
+												"text": "An Observable that completes once the redirect to connect the account has started. If you pass "
+											},
+											{
+												"kind": "code",
+												"text": "`openUrl`"
+											},
+											{
+												"kind": "text",
+												"text": ", it completes once your callback has resolved, which does not mean the browser navigated"
 											}
 										]
 									},
@@ -5126,7 +5134,15 @@
 										"content": [
 											{
 												"kind": "text",
-												"text": "An Observable that completes once the redirect to Auth0 has started"
+												"text": "An Observable that completes once the redirect to Auth0 has started. If you pass "
+											},
+											{
+												"kind": "code",
+												"text": "`openUrl`"
+											},
+											{
+												"kind": "text",
+												"text": ", it completes once your callback has resolved, which does not mean the browser navigated"
 											}
 										]
 									},
@@ -5303,7 +5319,15 @@
 											},
 											{
 												"kind": "text",
-												"text": ", this happens after the redirect to log out has started"
+												"text": ", this happens after the redirect to log out has started. If you pass an "
+											},
+											{
+												"kind": "code",
+												"text": "`openUrl`"
+											},
+											{
+												"kind": "text",
+												"text": " callback, it completes once your callback has resolved, which does not mean the browser navigated"
 											}
 										]
 									},
