@@ -23,6 +23,11 @@ module.exports = {
   // symbols that actually changed.
   pretty: true,
 
+  // Pin the source links to `main`. Without it TypeDoc links to the current
+  // commit, so every rebuild from a different HEAD rewrites every link, and the
+  // links are dropped when the build does not run in a normal git clone.
+  gitRevision: 'main',
+
   name: 'Auth0 Angular SDK',
 
   plugin: ['./scripts/typedoc-plugin.js'],

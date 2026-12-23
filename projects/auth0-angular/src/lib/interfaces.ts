@@ -106,7 +106,8 @@ export interface ObservableMfaApiClient {
    * call `getAccessTokenSilently()` afterwards to reflect the new session.
    * @param params The MFA token and the OTP, OOB or recovery code to verify
    * @returns An Observable that emits the token endpoint response
-   * @throws Rejects with {@link MfaVerifyError}
+   * @throws Rejects with {@link MfaVerifyError} if the MFA context is not found, or none of `otp`, `oobCode` or `recoveryCode` is given
+   * @throws Rejects with {@link GenericError} if the code is wrong or expired, or the token request fails
    */
   verify(params: VerifyParams): Observable<TokenEndpointResponse>;
 }
@@ -136,6 +137,7 @@ export interface ObservablePasskeyApiClient {
    * @throws Rejects with {@link PasskeyRegisterError}
    * @throws Rejects with {@link PasskeyVerificationRequiredError}
    * @throws Rejects with {@link PasskeyGetTokenError}
+   * @throws Rejects with {@link GenericError} if the token exchange fails
    * @throws Rejects with {@link PasskeyError}
    */
   signup(options: PasskeySignupOptions): Observable<TokenEndpointResponse>;
@@ -168,6 +170,7 @@ export interface ObservablePasskeyApiClient {
    * @returns An Observable that emits the token endpoint response
    * @throws Rejects with {@link PasskeyChallengeError}
    * @throws Rejects with {@link PasskeyGetTokenError}
+   * @throws Rejects with {@link GenericError} if the token exchange fails
    * @throws Rejects with {@link PasskeyError}
    */
   login(options?: PasskeyLoginOptions): Observable<TokenEndpointResponse>;
