@@ -206,7 +206,7 @@ export class AuthService<TAppState extends AppState = AppState>
    *
    * @param options The login options
    *
-   * @returns An Observable that completes once the redirect to Auth0 has started
+   * @returns An Observable that completes once the redirect to Auth0 has started. If you pass `openUrl`, it completes once your callback has resolved, which does not mean the browser navigated
    *
    * @category Authentication
    */
@@ -236,7 +236,7 @@ export class AuthService<TAppState extends AppState = AppState>
    *
    * @param options The connect account options
    *
-   * @returns An Observable that completes once the redirect to connect the account has started
+   * @returns An Observable that completes once the redirect to connect the account has started. If you pass `openUrl`, it completes once your callback has resolved, which does not mean the browser navigated
    *
    * @category Authentication
    */
@@ -293,7 +293,7 @@ export class AuthService<TAppState extends AppState = AppState>
    *
    * @param options The logout options
    *
-   * @returns An Observable that completes once the application session is cleared. Unless `openUrl` is `false`, this happens after the redirect to log out has started
+   * @returns An Observable that completes once the application session is cleared. Unless `openUrl` is `false`, this happens after the redirect to log out has started. If you pass an `openUrl` callback, it completes once your callback has resolved, which does not mean the browser navigated
    *
    * @category Authentication
    */
