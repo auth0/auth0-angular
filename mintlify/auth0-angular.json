@@ -3055,7 +3055,7 @@
 					"sources": [
 						{
 							"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
-							"line": 675,
+							"line": 672,
 							"character": 11
 						}
 					],
@@ -3145,7 +3145,7 @@
 					"sources": [
 						{
 							"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
-							"line": 788,
+							"line": 785,
 							"character": 11
 						}
 					],
@@ -3235,7 +3235,7 @@
 					"sources": [
 						{
 							"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
-							"line": 700,
+							"line": 697,
 							"character": 11
 						}
 					],
@@ -3450,7 +3450,7 @@
 					"sources": [
 						{
 							"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
-							"line": 661,
+							"line": 658,
 							"character": 2
 						}
 					],
@@ -3496,7 +3496,7 @@
 							"sources": [
 								{
 									"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
-									"line": 661,
+									"line": 658,
 									"character": 2
 								}
 							],
@@ -3586,7 +3586,7 @@
 					"sources": [
 						{
 							"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
-							"line": 638,
+							"line": 635,
 							"character": 2
 						}
 					],
@@ -3632,7 +3632,7 @@
 							"sources": [
 								{
 									"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
-									"line": 638,
+									"line": 635,
 									"character": 2
 								}
 							],
@@ -3677,7 +3677,7 @@
 													"sources": [
 														{
 															"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
-															"line": 642,
+															"line": 639,
 															"character": 4
 														}
 													],
@@ -3703,7 +3703,7 @@
 													"sources": [
 														{
 															"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
-															"line": 640,
+															"line": 637,
 															"character": 4
 														}
 													],
@@ -3731,7 +3731,7 @@
 													"sources": [
 														{
 															"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
-															"line": 641,
+															"line": 638,
 															"character": 4
 														}
 													],
@@ -3757,7 +3757,7 @@
 													"sources": [
 														{
 															"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
-															"line": 639,
+															"line": 636,
 															"character": 4
 														}
 													],
@@ -3839,15 +3839,39 @@
 							},
 							{
 								"kind": "text",
-								"text": " parameters\nwill be auto-generated. If the response is successful, results\nwill be valid according to their expiration times.\n\nIf refresh tokens are used, the token endpoint is called directly with the\n'refresh_token' grant. If no refresh token is available to make this call,\nthe SDK falls back to using an iframe to the '/authorize' URL.\n\nThis method may use a web worker to perform the token call if the in-memory\ncache is used.\n\nIf an "
+								"text": " parameters\nwill be auto-generated. If the response is successful, results\nwill be valid according to their expiration times.\n\nIf refresh tokens are used, the token endpoint is called directly with the\n'refresh_token' grant. If no refresh token is available to make this call,\nthe SDK only falls back to using an iframe to the '/authorize' URL if the\n"
 							},
 							{
 								"kind": "code",
-								"text": "`audience`"
+								"text": "`useRefreshTokensFallback`"
 							},
 							{
 								"kind": "text",
-								"text": " value is given to this function, the SDK always falls\nback to using an iframe to make the token exchange.\n\nNote that in all cases, falling back to an iframe requires access to\nthe "
+								"text": " setting is "
+							},
+							{
+								"kind": "code",
+								"text": "`true`"
+							},
+							{
+								"kind": "text",
+								"text": ". By default it is "
+							},
+							{
+								"kind": "code",
+								"text": "`false`"
+							},
+							{
+								"kind": "text",
+								"text": ", and\nthe call fails with "
+							},
+							{
+								"kind": "code",
+								"text": "`MissingRefreshTokenError`"
+							},
+							{
+								"kind": "text",
+								"text": ".\n\nThis method may use a web worker to perform the token call if the in-memory\ncache is used.\n\nFalling back to an iframe requires access to the "
 							},
 							{
 								"kind": "code",
@@ -3855,7 +3879,7 @@
 							},
 							{
 								"kind": "text",
-								"text": " cookie, and thus will not work in browsers that block third-party\ncookies by default (Safari, Brave, etc)."
+								"text": " cookie, so it\nfails where that cookie is blocked, for example in browsers that block\nthird-party cookies by default (Safari, Brave, etc)."
 							}
 						],
 						"blockTags": [
@@ -3914,7 +3938,7 @@
 									},
 									{
 										"kind": "text",
-										"text": " and no token is cached, or if the session expiry ceiling has been reached"
+										"text": " and there is no eligible cached token (a cached token with less than 60 seconds left is not eligible), or if the session expiry ceiling has been reached"
 									}
 								]
 							},
@@ -3932,17 +3956,17 @@
 					"sources": [
 						{
 							"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
-							"line": 370,
+							"line": 369,
 							"character": 2
 						},
 						{
 							"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
-							"line": 393,
+							"line": 391,
 							"character": 2
 						},
 						{
 							"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
-							"line": 428,
+							"line": 425,
 							"character": 2
 						}
 					],
@@ -3957,15 +3981,39 @@
 								"summary": [
 									{
 										"kind": "text",
-										"text": "Fetches a new access token and returns the response from the /oauth/token endpoint, omitting the refresh token.\n\nIf refresh tokens are used, the token endpoint is called directly with the\n'refresh_token' grant. If no refresh token is available to make this call,\nthe SDK falls back to using an iframe to the '/authorize' URL.\n\nIf an "
+										"text": "Fetches a new access token and returns the response from the /oauth/token endpoint, omitting the refresh token.\n\nIf refresh tokens are used, the token endpoint is called directly with the\n'refresh_token' grant. If no refresh token is available to make this call,\nthe SDK only falls back to using an iframe to the '/authorize' URL if the\n"
 									},
 									{
 										"kind": "code",
-										"text": "`audience`"
+										"text": "`useRefreshTokensFallback`"
 									},
 									{
 										"kind": "text",
-										"text": " value is given to this function, the SDK always falls\nback to using an iframe to make the token exchange.\n\nNote that in all cases, falling back to an iframe requires access to\nthe "
+										"text": " setting is "
+									},
+									{
+										"kind": "code",
+										"text": "`true`"
+									},
+									{
+										"kind": "text",
+										"text": ". By default it is "
+									},
+									{
+										"kind": "code",
+										"text": "`false`"
+									},
+									{
+										"kind": "text",
+										"text": ", and\nthe call fails with "
+									},
+									{
+										"kind": "code",
+										"text": "`MissingRefreshTokenError`"
+									},
+									{
+										"kind": "text",
+										"text": ".\n\nFalling back to an iframe requires access to the "
 									},
 									{
 										"kind": "code",
@@ -3973,7 +4021,7 @@
 									},
 									{
 										"kind": "text",
-										"text": " cookie, and thus will not work in browsers that block third-party\ncookies by default (Safari, Brave, etc)."
+										"text": " cookie, so it\nfails where that cookie is blocked, for example in browsers that block\nthird-party cookies by default (Safari, Brave, etc)."
 									}
 								],
 								"blockTags": [
@@ -4006,7 +4054,7 @@
 											},
 											{
 												"kind": "text",
-												"text": " and no token is cached, or if the session expiry ceiling has been reached"
+												"text": " and there is no eligible cached token (a cached token with less than 60 seconds left is not eligible), or if the session expiry ceiling has been reached"
 											}
 										]
 									},
@@ -4024,7 +4072,7 @@
 							"sources": [
 								{
 									"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
-									"line": 370,
+									"line": 369,
 									"character": 2
 								}
 							],
@@ -4070,7 +4118,7 @@
 															"sources": [
 																{
 																	"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
-																	"line": 371,
+																	"line": 370,
 																	"character": 41
 																}
 															],
@@ -4136,15 +4184,39 @@
 								"summary": [
 									{
 										"kind": "text",
-										"text": "Fetches a new access token and returns it.\n\nIf refresh tokens are used, the token endpoint is called directly with the\n'refresh_token' grant. If no refresh token is available to make this call,\nthe SDK falls back to using an iframe to the '/authorize' URL.\n\nIf an "
+										"text": "Fetches a new access token and returns it.\n\nIf refresh tokens are used, the token endpoint is called directly with the\n'refresh_token' grant. If no refresh token is available to make this call,\nthe SDK only falls back to using an iframe to the '/authorize' URL if the\n"
 									},
 									{
 										"kind": "code",
-										"text": "`audience`"
+										"text": "`useRefreshTokensFallback`"
 									},
 									{
 										"kind": "text",
-										"text": " value is given to this function, the SDK always falls\nback to using an iframe to make the token exchange.\n\nNote that in all cases, falling back to an iframe requires access to\nthe "
+										"text": " setting is "
+									},
+									{
+										"kind": "code",
+										"text": "`true`"
+									},
+									{
+										"kind": "text",
+										"text": ". By default it is "
+									},
+									{
+										"kind": "code",
+										"text": "`false`"
+									},
+									{
+										"kind": "text",
+										"text": ", and\nthe call fails with "
+									},
+									{
+										"kind": "code",
+										"text": "`MissingRefreshTokenError`"
+									},
+									{
+										"kind": "text",
+										"text": ".\n\nFalling back to an iframe requires access to the "
 									},
 									{
 										"kind": "code",
@@ -4152,7 +4224,7 @@
 									},
 									{
 										"kind": "text",
-										"text": " cookie, and thus will not work in browsers that block third-party\ncookies by default (Safari, Brave, etc)."
+										"text": " cookie, so it\nfails where that cookie is blocked, for example in browsers that block\nthird-party cookies by default (Safari, Brave, etc)."
 									}
 								],
 								"blockTags": [
@@ -4185,7 +4257,7 @@
 											},
 											{
 												"kind": "text",
-												"text": " and no token is cached, or if the session expiry ceiling has been reached"
+												"text": " and there is no eligible cached token (a cached token with less than 60 seconds left is not eligible), or if the session expiry ceiling has been reached"
 											}
 										]
 									},
@@ -4203,7 +4275,7 @@
 							"sources": [
 								{
 									"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
-									"line": 393,
+									"line": 391,
 									"character": 2
 								}
 							],
@@ -4269,7 +4341,7 @@
 					"sources": [
 						{
 							"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
-							"line": 473,
+							"line": 470,
 							"character": 2
 						}
 					],
@@ -4347,7 +4419,7 @@
 							"sources": [
 								{
 									"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
-									"line": 473,
+									"line": 470,
 									"character": 2
 								}
 							],
@@ -4413,7 +4485,7 @@
 					"sources": [
 						{
 							"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
-							"line": 598,
+							"line": 595,
 							"character": 2
 						}
 					],
@@ -4459,7 +4531,7 @@
 							"sources": [
 								{
 									"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
-									"line": 598,
+									"line": 595,
 									"character": 2
 								}
 							],
@@ -4523,7 +4595,7 @@
 					"sources": [
 						{
 							"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
-							"line": 553,
+							"line": 550,
 							"character": 2
 						}
 					],
@@ -4577,7 +4649,7 @@
 							"sources": [
 								{
 									"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
-									"line": 553,
+									"line": 550,
 									"character": 2
 								}
 							],
@@ -4693,7 +4765,7 @@
 					"sources": [
 						{
 							"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
-							"line": 517,
+							"line": 514,
 							"character": 2
 						}
 					],
@@ -4787,7 +4859,7 @@
 							"sources": [
 								{
 									"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
-									"line": 517,
+									"line": 514,
 									"character": 2
 								}
 							],
@@ -5552,7 +5624,7 @@
 					"sources": [
 						{
 							"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
-							"line": 616,
+							"line": 613,
 							"character": 2
 						}
 					],
@@ -5598,7 +5670,7 @@
 							"sources": [
 								{
 									"fileName": "projects/auth0-angular/src/lib/auth.service.ts",
-									"line": 616,
+									"line": 613,
 									"character": 2
 								}
 							],
