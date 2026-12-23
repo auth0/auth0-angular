@@ -353,17 +353,16 @@ export class AuthService<TAppState extends AppState = AppState>
    *
    * If refresh tokens are used, the token endpoint is called directly with the
    * 'refresh_token' grant. If no refresh token is available to make this call,
-   * the SDK falls back to using an iframe to the '/authorize' URL.
+   * the SDK only falls back to using an iframe to the '/authorize' URL if the
+   * `useRefreshTokensFallback` setting is `true`. By default it is `false`, and
+   * the call fails with `MissingRefreshTokenError`.
    *
-   * If an `audience` value is given to this function, the SDK always falls
-   * back to using an iframe to make the token exchange.
-   *
-   * Note that in all cases, falling back to an iframe requires access to
-   * the `auth0` cookie, and thus will not work in browsers that block third-party
-   * cookies by default (Safari, Brave, etc).
+   * Falling back to an iframe requires access to the `auth0` cookie, so it
+   * fails where that cookie is blocked, for example in browsers that block
+   * third-party cookies by default (Safari, Brave, etc).
    *
    * @param options The options for configuring the token fetch.
-   * @returns An Observable that emits the full response from the token endpoint, or `undefined` if `cacheMode` is `'cache-only'` and no token is cached, or if the session expiry ceiling has been reached
+   * @returns An Observable that emits the full response from the token endpoint, or `undefined` if `cacheMode` is `'cache-only'` and there is no eligible cached token (a cached token with less than 60 seconds left is not eligible), or if the session expiry ceiling has been reached
    *
    * @category Tokens
    */
@@ -376,17 +375,16 @@ export class AuthService<TAppState extends AppState = AppState>
    *
    * If refresh tokens are used, the token endpoint is called directly with the
    * 'refresh_token' grant. If no refresh token is available to make this call,
-   * the SDK falls back to using an iframe to the '/authorize' URL.
+   * the SDK only falls back to using an iframe to the '/authorize' URL if the
+   * `useRefreshTokensFallback` setting is `true`. By default it is `false`, and
+   * the call fails with `MissingRefreshTokenError`.
    *
-   * If an `audience` value is given to this function, the SDK always falls
-   * back to using an iframe to make the token exchange.
-   *
-   * Note that in all cases, falling back to an iframe requires access to
-   * the `auth0` cookie, and thus will not work in browsers that block third-party
-   * cookies by default (Safari, Brave, etc).
+   * Falling back to an iframe requires access to the `auth0` cookie, so it
+   * fails where that cookie is blocked, for example in browsers that block
+   * third-party cookies by default (Safari, Brave, etc).
    *
    * @param options The options for configuring the token fetch.
-   * @returns An Observable that emits the access token, or `undefined` if `cacheMode` is `'cache-only'` and no token is cached, or if the session expiry ceiling has been reached
+   * @returns An Observable that emits the access token, or `undefined` if `cacheMode` is `'cache-only'` and there is no eligible cached token (a cached token with less than 60 seconds left is not eligible), or if the session expiry ceiling has been reached
    *
    * @category Tokens
    */
@@ -407,21 +405,20 @@ export class AuthService<TAppState extends AppState = AppState>
    *
    * If refresh tokens are used, the token endpoint is called directly with the
    * 'refresh_token' grant. If no refresh token is available to make this call,
-   * the SDK falls back to using an iframe to the '/authorize' URL.
+   * the SDK only falls back to using an iframe to the '/authorize' URL if the
+   * `useRefreshTokensFallback` setting is `true`. By default it is `false`, and
+   * the call fails with `MissingRefreshTokenError`.
    *
    * This method may use a web worker to perform the token call if the in-memory
    * cache is used.
    *
-   * If an `audience` value is given to this function, the SDK always falls
-   * back to using an iframe to make the token exchange.
-   *
-   * Note that in all cases, falling back to an iframe requires access to
-   * the `auth0` cookie, and thus will not work in browsers that block third-party
-   * cookies by default (Safari, Brave, etc).
+   * Falling back to an iframe requires access to the `auth0` cookie, so it
+   * fails where that cookie is blocked, for example in browsers that block
+   * third-party cookies by default (Safari, Brave, etc).
    *
    * @param options The options for configuring the token fetch.
    *
-   * @returns An Observable that emits the access token, or the full token response when `detailedResponse` is `true`, or `undefined` if `cacheMode` is `'cache-only'` and no token is cached, or if the session expiry ceiling has been reached
+   * @returns An Observable that emits the access token, or the full token response when `detailedResponse` is `true`, or `undefined` if `cacheMode` is `'cache-only'` and there is no eligible cached token (a cached token with less than 60 seconds left is not eligible), or if the session expiry ceiling has been reached
    *
    * @category Tokens
    */
