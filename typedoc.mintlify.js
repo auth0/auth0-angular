@@ -39,6 +39,7 @@ module.exports = {
     '**/node_modules/@types/**',
     '**/node_modules/@angular/**',
     '**/node_modules/rxjs/**',
+    '**/node_modules/zone.js/**',
   ],
 
   // Group the sidebar by category rather than by TypeScript kind, so readers

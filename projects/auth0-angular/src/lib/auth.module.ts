@@ -10,16 +10,11 @@ import { AuthGuard } from './auth.guard';
  *
  * @example
  * ```ts
- * @NgModule({
- *   imports: [
- *     AuthModule.forRoot({
- *       domain: 'YOUR_AUTH0_DOMAIN',
- *       clientId: 'YOUR_AUTH0_CLIENT_ID',
- *       authorizationParams: { redirect_uri: window.location.origin },
- *     }),
- *   ],
+ * AuthModule.forRoot({
+ *   domain: 'YOUR_AUTH0_DOMAIN',
+ *   clientId: 'YOUR_AUTH0_CLIENT_ID',
+ *   authorizationParams: { redirect_uri: window.location.origin },
  * })
- * export class AppModule {}
  * ```
  *
  * @category Getting Started

@@ -33,7 +33,8 @@ import { Observable } from 'rxjs';
 
 /**
  * The options for `AuthService.loginWithRedirect`. Same as the spa-js
- * `RedirectLoginOptions` without `onRedirect`, which the service handles itself.
+ * `RedirectLoginOptions`, without the deprecated `onRedirect`. To control the
+ * redirect yourself, pass `openUrl`.
  *
  * @typeParam TAppState The shape of the `appState` to store before the redirect
  *
@@ -43,8 +44,9 @@ export interface RedirectLoginOptions<TAppState>
   extends Omit<SPARedirectLoginOptions<TAppState>, 'onRedirect'> {}
 
 /**
- * The options for `AuthService.logout`. Same as the spa-js `LogoutOptions`
- * without `onRedirect`, which the service handles itself.
+ * The options for `AuthService.logout`. Same as the spa-js `LogoutOptions`,
+ * without the deprecated `onRedirect`. To control the redirect yourself, pass
+ * `openUrl`.
  *
  * @category Service & State
  */
@@ -64,7 +66,7 @@ export interface ObservableMfaApiClient {
    * filtered by the challenge types stored in the MFA context.
    * @param mfaToken The `mfa_token` from the `MfaRequiredError`
    * @returns An Observable that emits the enrolled authenticators
-   * @throws {@link MfaListAuthenticatorsError}
+   * @throws Rejects with {@link MfaListAuthenticatorsError}
    */
   getAuthenticators(mfaToken: string): Observable<Authenticator[]>;
 
@@ -72,7 +74,7 @@ export interface ObservableMfaApiClient {
    * Enrolls a new MFA authenticator (OTP, SMS, Voice, Email, or Push).
    * @param params The factor to enroll and its details
    * @returns An Observable that emits the enrollment response
-   * @throws {@link MfaEnrollmentError}
+   * @throws Rejects with {@link MfaEnrollmentError}
    */
   enroll(params: EnrollParams): Observable<EnrollmentResponse>;
 
@@ -82,7 +84,7 @@ export interface ObservableMfaApiClient {
    * where it is optional.
    * @param params The MFA token, the challenge type and optionally the authenticator to challenge
    * @returns An Observable that emits the challenge response
-   * @throws {@link MfaChallengeError}
+   * @throws Rejects with {@link MfaChallengeError}
    */
   challenge(
     params: ChallengeAuthenticatorParams
@@ -93,7 +95,7 @@ export interface ObservableMfaApiClient {
    * A non-empty result means the user must enroll before they can authenticate.
    * @param mfaToken The `mfa_token` from the `MfaRequiredError`
    * @returns An Observable that emits the factors the user can enroll
-   * @throws {@link MfaEnrollmentFactorsError}
+   * @throws Rejects with {@link MfaEnrollmentFactorsError}
    */
   getEnrollmentFactors(mfaToken: string): Observable<EnrollmentFactor[]>;
 
@@ -104,7 +106,7 @@ export interface ObservableMfaApiClient {
    * call `getAccessTokenSilently()` afterwards to reflect the new session.
    * @param params The MFA token and the OTP, OOB or recovery code to verify
    * @returns An Observable that emits the token endpoint response
-   * @throws {@link MfaVerifyError}
+   * @throws Rejects with {@link MfaVerifyError}
    */
   verify(params: VerifyParams): Observable<TokenEndpointResponse>;
 }
@@ -131,10 +133,10 @@ export interface ObservablePasskeyApiClient {
    * Collect the OTP codes and call `continueSignup()` to finish.
    * @param options The signup options
    * @returns An Observable that emits the token endpoint response
-   * @throws {@link PasskeyRegisterError}
-   * @throws {@link PasskeyVerificationRequiredError}
-   * @throws {@link PasskeyGetTokenError}
-   * @throws {@link PasskeyError}
+   * @throws Rejects with {@link PasskeyRegisterError}
+   * @throws Rejects with {@link PasskeyVerificationRequiredError}
+   * @throws Rejects with {@link PasskeyGetTokenError}
+   * @throws Rejects with {@link PasskeyError}
    */
   signup(options: PasskeySignupOptions): Observable<TokenEndpointResponse>;
 
@@ -150,9 +152,9 @@ export interface ObservablePasskeyApiClient {
    * passkey is reused, so the user is not prompted again.
    * @param verification The OTP codes for the identifiers that need verification
    * @returns An Observable that emits the token endpoint response
-   * @throws {@link PasskeyError} With code `no_pending_signup`, `missing_verification_code` or `passkey_cancelled`
-   * @throws {@link PasskeyGetTokenError} If an OTP code is wrong and the session is still active (`isRetryable: true`)
-   * @throws {@link GenericError} If the token exchange fails
+   * @throws Rejects with {@link PasskeyError} with code `no_pending_signup`, `missing_verification_code` or `passkey_cancelled`
+   * @throws Rejects with {@link PasskeyGetTokenError} if an OTP code is wrong and the session is still active (`isRetryable: true`)
+   * @throws Rejects with {@link GenericError} if the token exchange fails
    */
   continueSignup(verification: {
     email?: string;
@@ -164,9 +166,9 @@ export interface ObservablePasskeyApiClient {
    * Updates `isAuthenticated$` and `user$` on success.
    * @param options The login options
    * @returns An Observable that emits the token endpoint response
-   * @throws {@link PasskeyChallengeError}
-   * @throws {@link PasskeyGetTokenError}
-   * @throws {@link PasskeyError}
+   * @throws Rejects with {@link PasskeyChallengeError}
+   * @throws Rejects with {@link PasskeyGetTokenError}
+   * @throws Rejects with {@link PasskeyError}
    */
   login(options?: PasskeyLoginOptions): Observable<TokenEndpointResponse>;
 
@@ -186,8 +188,8 @@ export interface ObservablePasskeyApiClient {
    * Does not change the auth state.
    * @param options The signup challenge options
    * @returns An Observable that emits the signup challenge
-   * @throws {@link PasskeyError} If WebAuthn is not supported in the browser
-   * @throws {@link PasskeyRegisterError} If the challenge request fails
+   * @throws Rejects with {@link PasskeyError} if WebAuthn is not supported in the browser
+   * @throws Rejects with {@link PasskeyRegisterError} if the challenge request fails
    */
   getSignupChallenge(
     options: PasskeySignupChallengeOptions
@@ -204,8 +206,8 @@ export interface ObservablePasskeyApiClient {
    * Does not change the auth state.
    * @param options The login challenge options
    * @returns An Observable that emits the login challenge
-   * @throws {@link PasskeyError} If WebAuthn is not supported in the browser
-   * @throws {@link PasskeyChallengeError} If the challenge request fails
+   * @throws Rejects with {@link PasskeyError} if WebAuthn is not supported in the browser
+   * @throws Rejects with {@link PasskeyChallengeError} if the challenge request fails
    */
   getLoginChallenge(
     options?: PasskeyLoginChallengeOptions
@@ -225,10 +227,10 @@ export interface ObservablePasskeyApiClient {
    * `credential`, and new codes for `error.verificationRequired`.
    * @param options The `authSession`, the signed credential and any verification codes
    * @returns An Observable that emits the token endpoint response
-   * @throws {@link PasskeyError} If WebAuthn is not supported in the browser
-   * @throws {@link PasskeyError} If the credential is invalid or a code in `verification` is empty
-   * @throws {@link PasskeyGetTokenError} If an OTP code is wrong and the session is still active (`isRetryable: true`)
-   * @throws {@link GenericError} If the token exchange fails
+   * @throws Rejects with {@link PasskeyError} if WebAuthn is not supported in the browser
+   * @throws Rejects with {@link PasskeyError} if the credential is invalid or a code in `verification` is empty
+   * @throws Rejects with {@link PasskeyGetTokenError} if an OTP code is wrong and the session is still active (`isRetryable: true`)
+   * @throws Rejects with {@link GenericError} if the token exchange fails
    */
   getTokenWithPasskey(
     options: PasskeyGetTokenOptions
@@ -247,7 +249,7 @@ export interface ObservableMyAccountApiClient {
   /**
    * Returns the list of factors with their enabled and enrollment status.
    * @returns An Observable that emits the factors
-   * @throws {@link MyAccountApiError}
+   * @throws Rejects with {@link MyAccountApiError}
    */
   getFactors(): Observable<Factor[]>;
 
@@ -256,7 +258,7 @@ export interface ObservableMyAccountApiClient {
    * optionally filtered by type.
    * @param type Only return methods of this type
    * @returns An Observable that emits the authentication methods
-   * @throws {@link MyAccountApiError}
+   * @throws Rejects with {@link MyAccountApiError}
    */
   getAuthenticationMethods(
     type?: AuthenticationMethodType
@@ -266,7 +268,7 @@ export interface ObservableMyAccountApiClient {
    * Returns a single authentication method by its ID.
    * @param id The ID of the authentication method
    * @returns An Observable that emits the authentication method
-   * @throws {@link MyAccountApiError}
+   * @throws Rejects with {@link MyAccountApiError}
    */
   getAuthenticationMethod(id: string): Observable<AuthenticationMethod>;
 
@@ -274,7 +276,7 @@ export interface ObservableMyAccountApiClient {
    * Deletes the specified authentication method.
    * @param id The ID of the authentication method to delete
    * @returns An Observable that completes once the method is deleted
-   * @throws {@link MyAccountApiError}
+   * @throws Rejects with {@link MyAccountApiError}
    */
   deleteAuthenticationMethod(id: string): Observable<void>;
 
@@ -283,7 +285,7 @@ export interface ObservableMyAccountApiClient {
    * @param id The ID of the authentication method to update
    * @param data The fields to update
    * @returns An Observable that emits the updated authentication method
-   * @throws {@link MyAccountApiError}
+   * @throws Rejects with {@link MyAccountApiError}
    */
   updateAuthenticationMethod(
     id: string,
@@ -297,7 +299,7 @@ export interface ObservableMyAccountApiClient {
    * response, for example to read the password `policy`.
    * @param options The type of method to enroll and its details
    * @returns An Observable that emits the enrollment challenge response
-   * @throws {@link MyAccountApiError}
+   * @throws Rejects with {@link MyAccountApiError}
    */
   enrollmentChallenge(
     options: EnrollmentChallengeOptions
@@ -308,7 +310,7 @@ export interface ObservableMyAccountApiClient {
    * Returns the created `AuthenticationMethod`.
    * @param options The method type and the data that completes the enrollment
    * @returns An Observable that emits the created authentication method
-   * @throws {@link MyAccountApiError}
+   * @throws Rejects with {@link MyAccountApiError}
    */
   enrollmentVerify(
     options: EnrollmentVerifyOptions
@@ -326,7 +328,7 @@ export interface ObservableMyAccountApiClient {
    * production use. The feature must be enabled for your tenant.
    * @param options Which profile fields to include or exclude
    * @returns An Observable that emits the user profile
-   * @throws {@link MyAccountApiError}
+   * @throws Rejects with {@link MyAccountApiError}
    */
   getUserProfile(options?: GetUserProfileOptions): Observable<UserProfile>;
 
@@ -342,7 +344,7 @@ export interface ObservableMyAccountApiClient {
    * production use. The feature must be enabled for your tenant.
    * @param data The profile fields to update
    * @returns An Observable that emits the updated profile
-   * @throws {@link MyAccountApiError}
+   * @throws Rejects with {@link MyAccountApiError}
    */
   updateUserProfile(data: UpdateUserProfileRequest): Observable<UserProfile>;
 }

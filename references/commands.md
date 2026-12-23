@@ -51,7 +51,9 @@ npx tsc --noEmit
 ## API Docs
 
 ```bash
-npm run docs    # Generates TypeDoc output
+npm run docs            # Builds both outputs below (the .shiprc postbump runs this on release)
+npm run docs:html       # HTML reference in docs/
+npm run docs:mintlify   # Mintlify artifact in mintlify/auth0-angular.json
 ```
 
 ## E2E Tests (Cypress)

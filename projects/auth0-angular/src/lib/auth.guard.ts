@@ -11,8 +11,9 @@ import { AuthService } from './auth.service';
 
 /**
  * Protects routes so they can only be reached when the user is authenticated.
- * An unauthenticated user is sent to log in, and returns to the requested URL
- * afterwards.
+ * `canActivate` and `canActivateChild` send an unauthenticated user to log in,
+ * and return them to the requested URL afterwards. `canLoad` only checks the
+ * current state.
  *
  * @example
  * ```ts

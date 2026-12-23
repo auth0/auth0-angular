@@ -68,6 +68,9 @@ export class AuthHttpInterceptor implements HttpInterceptor {
    * Adds the access token to the request if its URL and method match an entry
    * in the allowed list, then passes the request on.
    *
+   * A matching request waits for the SDK to finish loading. If no token is
+   * available, the request fails unless the route sets `allowAnonymous`.
+   *
    * @param req The outgoing request
    * @param next The next handler in the interceptor chain
    * @returns An Observable of the HTTP events for the request

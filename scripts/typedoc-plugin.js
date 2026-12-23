@@ -234,7 +234,6 @@ function load(app) {
           `${reExportCount} of them re-exported from dependencies.`
       );
     },
-    undefined,
     1000
   );
 }

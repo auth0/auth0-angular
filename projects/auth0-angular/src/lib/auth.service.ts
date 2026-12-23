@@ -206,7 +206,7 @@ export class AuthService<TAppState extends AppState = AppState>
    *
    * @param options The login options
    *
-   * @returns An Observable that completes once the browser has been redirected to Auth0
+   * @returns An Observable that completes once the redirect to Auth0 has started
    *
    * @category Authentication
    */
@@ -236,7 +236,7 @@ export class AuthService<TAppState extends AppState = AppState>
    *
    * @param options The connect account options
    *
-   * @returns An Observable that completes once the browser has been redirected to connect the account
+   * @returns An Observable that completes once the redirect to connect the account has started
    *
    * @category Authentication
    */
@@ -293,7 +293,7 @@ export class AuthService<TAppState extends AppState = AppState>
    *
    * @param options The logout options
    *
-   * @returns An Observable that completes once the application session is cleared
+   * @returns An Observable that completes once the application session is cleared. Unless `openUrl` is `false`, this happens after the redirect to log out has started
    *
    * @category Authentication
    */
@@ -351,8 +351,19 @@ export class AuthService<TAppState extends AppState = AppState>
   /**
    * Fetches a new access token and returns the response from the /oauth/token endpoint, omitting the refresh token.
    *
+   * If refresh tokens are used, the token endpoint is called directly with the
+   * 'refresh_token' grant. If no refresh token is available to make this call,
+   * the SDK falls back to using an iframe to the '/authorize' URL.
+   *
+   * If an `audience` value is given to this function, the SDK always falls
+   * back to using an iframe to make the token exchange.
+   *
+   * Note that in all cases, falling back to an iframe requires access to
+   * the `auth0` cookie, and thus will not work in browsers that block third-party
+   * cookies by default (Safari, Brave, etc).
+   *
    * @param options The options for configuring the token fetch.
-   * @returns An Observable that emits the full response from the token endpoint, or `undefined` if no token is available
+   * @returns An Observable that emits the full response from the token endpoint, or `undefined` if `cacheMode` is `'cache-only'` and no token is cached, or if the session expiry ceiling has been reached
    *
    * @category Tokens
    */
@@ -363,8 +374,19 @@ export class AuthService<TAppState extends AppState = AppState>
   /**
    * Fetches a new access token and returns it.
    *
+   * If refresh tokens are used, the token endpoint is called directly with the
+   * 'refresh_token' grant. If no refresh token is available to make this call,
+   * the SDK falls back to using an iframe to the '/authorize' URL.
+   *
+   * If an `audience` value is given to this function, the SDK always falls
+   * back to using an iframe to make the token exchange.
+   *
+   * Note that in all cases, falling back to an iframe requires access to
+   * the `auth0` cookie, and thus will not work in browsers that block third-party
+   * cookies by default (Safari, Brave, etc).
+   *
    * @param options The options for configuring the token fetch.
-   * @returns An Observable that emits the access token, or `undefined` if no token is available
+   * @returns An Observable that emits the access token, or `undefined` if `cacheMode` is `'cache-only'` and no token is cached, or if the session expiry ceiling has been reached
    *
    * @category Tokens
    */
@@ -399,7 +421,7 @@ export class AuthService<TAppState extends AppState = AppState>
    *
    * @param options The options for configuring the token fetch.
    *
-   * @returns An Observable that emits the access token, or the full token response when `detailedResponse` is `true`, or `undefined` if no token is available
+   * @returns An Observable that emits the access token, or the full token response when `detailedResponse` is `true`, or `undefined` if `cacheMode` is `'cache-only'` and no token is cached, or if the session expiry ceiling has been reached
    *
    * @category Tokens
    */
