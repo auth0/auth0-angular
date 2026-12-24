@@ -13,6 +13,8 @@ import { AuthHttpInterceptor } from './auth.interceptor';
  * @param route Contains the information about a route associated with a component loaded in an outlet at a particular moment in time.
  * @param state Represents the state of the router at a moment in time.
  * @returns An Observable, indicating if the route can be accessed or not
+ *
+ * @category Route Protection
  */
 export const authGuardFn = (
   route: ActivatedRouteSnapshot,
@@ -28,6 +30,8 @@ export const authGuardFn = (
  * @param handle Represents the next interceptor in an interceptor chain, or the real backend if there are no
  * further interceptors.
  * @returns An Observable representing the intercepted HttpRequest
+ *
+ * @category HTTP Interceptor
  */
 export const authHttpInterceptorFn = (
   req: HttpRequest<any>,

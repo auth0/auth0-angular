@@ -51,8 +51,12 @@ npx tsc --noEmit
 ## API Docs
 
 ```bash
-npm run docs    # Generates TypeDoc output
+npm run docs            # Builds both outputs below. The .shiprc postbump runs it during release preparation.
+npm run docs:html       # HTML reference in docs/
+npm run docs:mintlify   # Mintlify artifact in mintlify/auth0-angular.json
 ```
+
+The release workflow only publishes, it does not regenerate the reference. For a release started with `workflow_dispatch`, run `npm run docs:mintlify` first and commit `mintlify/auth0-angular.json`, otherwise the published reference can be stale. New exports need a `@category` tag or `docs:mintlify` fails.
 
 ## E2E Tests (Cypress)
 

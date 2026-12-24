@@ -11,6 +11,8 @@ import { InjectionToken, Injectable, Optional, Inject } from '@angular/core';
 
 /**
  * Defines a common set of HTTP methods.
+ *
+ * @category HTTP Interceptor
  */
 export const enum HttpMethod {
   Get = 'GET',
@@ -26,6 +28,8 @@ export const enum HttpMethod {
  *
  * - an object of type HttpInterceptorRouteConfig
  * - a string
+ *
+ * @category HTTP Interceptor
  */
 export type ApiRouteDefinition = HttpInterceptorRouteConfig | string;
 
@@ -33,6 +37,9 @@ export type ApiRouteDefinition = HttpInterceptorRouteConfig | string;
  * A custom type guard to help identify route definitions that are actually HttpInterceptorRouteConfig types.
  *
  * @param def The route definition type
+ * @returns `true` if the definition is an `HttpInterceptorRouteConfig` object rather than a string
+ *
+ * @category HTTP Interceptor
  */
 export function isHttpInterceptorRouteConfig(
   def: ApiRouteDefinition
@@ -42,13 +49,22 @@ export function isHttpInterceptorRouteConfig(
 
 /**
  * Configuration for the HttpInterceptor
+ *
+ * @category HTTP Interceptor
  */
 export interface HttpInterceptorConfig {
+  /**
+   * The routes to attach an access token to. Each entry is either a URL string
+   * (a trailing `*` matches the start of the URL) or an `HttpInterceptorRouteConfig`.
+   * Requests that match no entry are sent without a token.
+   */
   allowedList: ApiRouteDefinition[];
 }
 
 /**
  * Configuration for a single interceptor route
+ *
+ * @category HTTP Interceptor
  */
 export interface HttpInterceptorRouteConfig {
   /**
@@ -61,10 +77,8 @@ export interface HttpInterceptorRouteConfig {
    *
    * A wildcard character can be used to match only the start of the URL.
    *
-   * @usagenotes
-   *
-   * '/api' - exactly match the route /api
-   * '/api/*' - match any route that starts with /api/
+   * @remarks
+   * `'/api'` exactly matches the route /api, and `'/api/*'` matches any route that starts with /api/
    */
   uri?: string;
 
@@ -105,6 +119,8 @@ export interface HttpInterceptorRouteConfig {
 
 /**
  * Configuration for the authentication service
+ *
+ * @category Getting Started
  */
 export interface AuthConfig extends Auth0ClientOptions {
   /**
@@ -140,6 +156,8 @@ export interface AuthConfig extends Auth0ClientOptions {
 
 /**
  * The account that has been connected during the connect flow.
+ *
+ * @category Service & State
  */
 export type ConnectedAccount = Omit<
   ConnectAccountRedirectResult,
@@ -149,6 +167,8 @@ export type ConnectedAccount = Omit<
 /**
  * Angular specific state to be stored before redirect
  * and any account that the user may have connected to.
+ *
+ * @category Service & State
  */
 export interface AppState {
   /**
@@ -177,13 +197,16 @@ export interface AppState {
 /**
  * Injection token for accessing configuration.
  *
- * @usageNotes
- *
  * Use the `Inject` decorator to access the configuration from a service or component:
  *
+ * @example
+ * ```ts
+ * class MyService {
+ *   constructor(@Inject(AuthConfigService) config: AuthConfig) {}
+ * }
  * ```
- * class MyService(@Inject(AuthConfigService) config: AuthConfig) {}
- * ```
+ *
+ * @category Getting Started
  */
 export const AuthConfigService = new InjectionToken<AuthConfig>(
   'auth0-angular.config'
@@ -194,8 +217,7 @@ export const AuthConfigService = new InjectionToken<AuthConfig>(
  * used to provide configuration outside of using AuthModule.forRoot, i.e. from
  * a factory provided by APP_INITIALIZER.
  *
- * @usage
- *
+ * @example
  * ```js
  * // app.module.ts
  * // ---------------------------
@@ -230,6 +252,7 @@ export const AuthConfigService = new InjectionToken<AuthConfig>(
  * ],
  * ```
  *
+ * @category Getting Started
  */
 @Injectable({ providedIn: 'root' })
 export class AuthClientConfig {
@@ -242,7 +265,7 @@ export class AuthClientConfig {
   }
 
   /**
-   * Sets configuration to be read by other consumers of the service (see usage notes)
+   * Sets configuration to be read by other consumers of the service (see the example above)
    *
    * @param config The configuration to set
    */
@@ -252,6 +275,8 @@ export class AuthClientConfig {
 
   /**
    * Gets the config that has been set by other consumers of the service
+   *
+   * @returns The configuration that was set
    */
   get(): AuthConfig {
     return this.config as AuthConfig;

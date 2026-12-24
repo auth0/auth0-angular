@@ -21,6 +21,8 @@ import { Auth0ClientService } from './auth.client';
 
 /**
  * Tracks the Authentication State for the SDK
+ *
+ * @category Service & State
  */
 @Injectable({ providedIn: 'root' })
 export class AuthState {
